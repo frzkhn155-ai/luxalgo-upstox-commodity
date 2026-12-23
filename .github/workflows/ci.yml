@@ -1,0 +1,54 @@
+name: CI / Smoke test
+
+on:
+  workflow_dispatch:
+    inputs:
+      commodity:
+        description: "Commodity to resolve (CSV smoke test)"
+        required: false
+        default: "CRUDEOIL"
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Syntax check
+        run: python -m py_compile luxalgo_upstox_multi_tf_commodity.py
+
+      - name: CLI help
+        run: python luxalgo_upstox_multi_tf_commodity.py --help
+
+      - name: Resolve futures contract (CSV, no token)
+        env:
+          COMMODITY: ${{ github.event.inputs.commodity || 'CRUDEOIL' }}
+        run: |
+          python - <<'PY'
+          import importlib.util, os, sys
+          spec = importlib.util.spec_from_file_location("bot", "luxalgo_upstox_multi_tf_commodity.py")
+          bot = importlib.util.module_from_spec(spec)
+          spec.loader.exec_module(bot)
+          commodity = os.environ.get("COMMODITY", "CRUDEOIL")
+          client = bot.UpstoxClient(token="ci-dummy", mode="paper")
+          c = client._find_via_csv(commodity)
+          if not c:
+              print(f"FAILED: no contract for {commodity}")
+              sys.exit(1)
+          print(f"OK {commodity} -> {c['trading_symbol']} key={c['instrument_key']} lot={c['lot_size']} exp={c['expiry']}")
+          PY

@@ -48,3 +48,6 @@ Run one process per commodity. `--lots` is the number of lots per timeframe.
 - Contract rollover: a position saved from an older contract is priced using the new contract's LTP. Close positions before expiry.
 - The timeframes share one contract, so the broker nets opposite positions.
 - Paper-test first; this code has not been run against live Upstox data.
+
+## Note
+The main Python engine (`luxalgo_upstox_multi_tf_commodity.py`) is ~48KB. If the file in the repo is a short placeholder, replace it with the full script from the original zip attachment.

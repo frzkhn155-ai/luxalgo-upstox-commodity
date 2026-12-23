@@ -1,0 +1,6 @@
+.env
+*.log
+bot_state_*.json
+signal_log_*.csv
+upstox_token*.txt
+__pycache__/

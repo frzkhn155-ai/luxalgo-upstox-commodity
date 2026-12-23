@@ -1,0 +1,10 @@
+The main script is missing from this repo because of upload size limits in the automation path.
+
+Please upload luxalgo_upstox_multi_tf_commodity.py (from the original zip, or the fixed copy from the Grok session) to the repo root:
+
+1. Open the Code tab
+2. Add file → Upload files
+3. Choose luxalgo_upstox_multi_tf_commodity.py
+4. Commit to main
+
+Then open Actions → "CI / Smoke test" → Run workflow

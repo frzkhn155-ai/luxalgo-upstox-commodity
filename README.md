@@ -49,5 +49,15 @@ Run one process per commodity. `--lots` is the number of lots per timeframe.
 - The timeframes share one contract, so the broker nets opposite positions.
 - Paper-test first; this code has not been run against live Upstox data.
 
-## Note
-The main Python engine (`luxalgo_upstox_multi_tf_commodity.py`) is ~48KB. If the file in the repo is a short placeholder, replace it with the full script from the original zip attachment.
+## Test status (2026-12-23)
+
+Local smoke test (no valid Upstox token):
+
+- `python3 -m py_compile` → OK
+- `--help` → OK
+- MCX instrument CSV fallback fixed: type is `FUTCOM` (not `FUT`); name normalized (`CRUDE OIL` → `CRUDEOIL`); minis (M/TEN/100/MIC) filtered out.
+- Resolved contracts: CRUDEOIL27JANFUT, GOLD27FEBFUT, SILVER27MARFUT, NATURALGAS26DECFUT, COPPER26DECFUT
+- Historical 1m candles (V3) load without auth (~6k bars)
+- Paper mode starts multi-TF engine; live LTP requires a valid `UPSTOX_TOKEN` (401 without it)
+
+**Important:** Upload the fixed full `luxalgo_upstox_multi_tf_commodity.py` (from this session / the original zip with the CSV fix applied) if the repo still lacks the ~50KB engine file.

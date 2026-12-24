@@ -1,0 +1,164 @@
+name: LuxAlgo Commodity Multi-TF Bot
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'paper or live'
+        type: choice
+        options:
+          - paper
+          - live
+        required: true
+        default: paper
+      commodity:
+        description: 'MCX commodity (GOLD, SILVER, CRUDEOIL, NATURALGAS, COPPER, ...)'
+        type: string
+        required: true
+        default: 'CRUDEOIL'
+      lots:
+        description: 'Lots per timeframe'
+        type: string
+        required: true
+        default: '1'
+      intervals:
+        description: 'Comma-separated intervals (e.g. 3,5,15)'
+        type: string
+        required: true
+        default: '3,5,15'
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: luxalgo-commodity-${{ inputs.commodity || 'default' }}
+  cancel-in-progress: false
+
+jobs:
+  luxalgo-commodity:
+    name: Run Commodity Multi-TF Engine
+    runs-on: ubuntu-latest
+    timeout-minutes: 370
+
+    steps:
+      - name: Market pre-check
+        id: precheck
+        env:
+          TZ: Asia/Kolkata
+        run: |
+          set +e
+          NOW_DOW=$(date +%u)
+          NOW_HM=$(date +%H:%M)
+          NOW_FULL=$(date '+%Y-%m-%d %H:%M:%S %Z')
+          echo "Current time (IST): $NOW_FULL"
+          SHOULD_RUN=true
+          REASON=""
+          if [ "$NOW_DOW" -ge 6 ]; then
+            SHOULD_RUN=false
+            REASON="Weekend — market closed"
+          fi
+          if [ "$SHOULD_RUN" = "true" ]; then
+            if [[ "$NOW_HM" < "08:55" || "$NOW_HM" > "23:00" ]]; then
+              SHOULD_RUN=false
+              REASON="Outside start window 08:55-23:00 IST (now $NOW_HM)"
+            fi
+          fi
+          echo "should_run=$SHOULD_RUN" >> "$GITHUB_OUTPUT"
+          echo "reason=$REASON" >> "$GITHUB_OUTPUT"
+
+      - name: Checkout repository
+        if: steps.precheck.outputs.should_run == 'true'
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        if: steps.precheck.outputs.should_run == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install dependencies
+        if: steps.precheck.outputs.should_run == 'true'
+        run: pip install -r requirements.txt
+
+      - name: Validate inputs
+        if: steps.precheck.outputs.should_run == 'true'
+        env:
+          MODE: ${{ inputs.mode }}
+          LOTS: ${{ inputs.lots }}
+        run: |
+          case "$MODE" in paper|live) ;; *) echo "Invalid mode: $MODE" >&2; exit 1 ;; esac
+          python -c 'import sys; n = int(sys.argv[1]); sys.exit(0 if 0 < n <= 1000 else 1)' "$LOTS"
+
+      - name: Validate UPSTOX_TOKEN with Upstox
+        if: steps.precheck.outputs.should_run == 'true'
+        env:
+          UPSTOX_TOKEN: ${{ secrets.UPSTOX_TOKEN }}
+        run: |
+          set -euo pipefail
+          if [ -z "$UPSTOX_TOKEN" ]; then
+            echo "UPSTOX_TOKEN secret is empty."
+            exit 1
+          fi
+          HTTP_CODE=$(curl -sS -o /dev/null -w '%{http_code}' -m 15 \
+            -H "Accept: application/json" \
+            -H "Authorization: Bearer $UPSTOX_TOKEN" \
+            https://api.upstox.com/v2/user/profile || true)
+          case "$HTTP_CODE" in
+            200) echo "Token validated." ;;
+            401) echo "Token expired or invalid (401)."; exit 1 ;;
+            403) echo "Token check blocked (403 / IP)."; exit 1 ;;
+            *) echo "Token validation inconclusive (HTTP $HTTP_CODE)."; exit 1 ;;
+          esac
+
+      - name: Run commodity multi-TF engine
+        if: steps.precheck.outputs.should_run == 'true'
+        env:
+          UPSTOX_TOKEN: ${{ secrets.UPSTOX_TOKEN }}
+          UPSTOX_PROXY_URL: ${{ secrets.UPSTOX_PROXY_URL }}
+          HTTPS_PROXY: ${{ secrets.UPSTOX_PROXY_URL }}
+          HTTP_PROXY: ${{ secrets.UPSTOX_PROXY_URL }}
+          TZ: Asia/Kolkata
+          MODE: ${{ inputs.mode }}
+          LOTS: ${{ inputs.lots }}
+          INTERVALS: ${{ inputs.intervals }}
+          COMMODITY: ${{ inputs.commodity }}
+        run: |
+          set -o pipefail
+          python -u luxalgo_upstox_multi_tf_commodity.py \
+            --mode "$MODE" \
+            --commodity "$COMMODITY" \
+            --lots "$LOTS" \
+            --intervals "$INTERVALS" \
+            2>&1 | tee luxalgo_console_commodity.log
+
+      - name: Commit session logs
+        if: always() && steps.precheck.outputs.should_run == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          for f in luxalgo_live_production_multi_commodity.log luxalgo_console_commodity.log bot_state_*.json signal_log_*.csv; do
+            for path in $f; do [ -f "$path" ] && git add -f "$path"; done
+          done
+          if git diff --staged --quiet; then
+            echo "No log files changed."
+          else
+            git commit -m "logs: commodity session $(date +'%Y-%m-%d') [run ${{ github.run_id }}]"
+            git push
+          fi
+
+      - name: Upload run logs
+        if: always() && steps.precheck.outputs.should_run == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: luxalgo-commodity-logs-${{ github.run_id }}
+          path: |
+            luxalgo_live_production_multi_commodity.log
+            luxalgo_console_commodity.log
+            bot_state_*.json
+            signal_log_*.csv
+          if-no-files-found: ignore
+          retention-days: 7

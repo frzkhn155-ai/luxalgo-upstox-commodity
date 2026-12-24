@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-24",
+  "commodity": "CRUDEOIL",
+  "instrument_key": "MCX_FO|580377",
+  "positions": {
+    "3": null,
+    "5": null,
+    "15": null
+  },
+  "trades_today": {
+    "3": 1,
+    "5": 0,
+    "15": 0
+  }
+}

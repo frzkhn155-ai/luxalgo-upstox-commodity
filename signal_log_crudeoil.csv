@@ -1,0 +1,2 @@
+time,commodity,symbol,timeframe,side,trigger,entry,initial_sl,qty,status
+2026-12-24 22:30:01,CRUDEOIL,CRUDEOIL FUT 19 JAN 27,3,BUY,SUPPORT BOUNCE (GREEN LINE),7600.0,7554.4,1,SUCCESS

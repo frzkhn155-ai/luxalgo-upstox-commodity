@@ -39,3 +39,871 @@
 2026-12-24 22:33:53,942 [WARNING] ⚠️ Quote frozen at ₹7529.00 for 15 polls: ignoring for bar building and blocking new entries.
 2026-12-24 22:33:57,171 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7529.00 (STALE) | 22:33:56 | 3m: flat | 5m: flat | 15m: flat
 2026-12-24 22:34:19,806 [INFO] ✅ Quote moving again.
+2026-12-28 19:44:49,429 [INFO] Resolved contract: COPPER FUT 31 DEC 26 | key MCX_FO|581714 | expiry 2026-12-31 | lot 2500 | tick 5.0
+2026-12-28 19:44:50,159 [INFO] Loaded 4224 1-minute bars for pre-warming (historical 3580, intraday 644, today 644). Last bar: 2026-12-28 19:43
+2026-12-28 19:44:50,177 [INFO] === COMMODITY MULTI-TIMEFRAME BOT STARTED [LIVE] ===
+2026-12-28 19:44:50,177 [INFO] Commodity: COPPER | Contract: COPPER FUT 31 DEC 26 | Lots per TF: 1 (contract lot size 2500)
+2026-12-28 19:44:50,177 [INFO] Strategies: BREAKOUTS + SUPPORT/RESISTANCE BOUNCES (LONG & SHORT)
+2026-12-28 19:44:50,177 [INFO] [3m] SL 0.6% | BE +0.3% | Trail +0.4% (giveback 20.0%) | Lookback 14
+2026-12-28 19:44:50,177 [INFO] [5m] SL 0.8% | BE +0.4% | Trail +0.6% (giveback 22.0%) | Lookback 14
+2026-12-28 19:44:50,177 [INFO] [15m] SL 1.0% | BE +0.5% | Trail +0.7% (giveback 25.0%) | Lookback 14
+2026-12-28 19:44:50,177 [INFO] Each timeframe holds its own position independently.
+2026-12-28 19:45:21,214 [INFO] [3m] Closed bar [19:42]: O: 1145.00 H: 1145.15 L: 1144.80 C: 1145.15
+2026-12-28 19:45:21,216 [INFO] [5m] Closed bar [19:40]: O: 1144.50 H: 1145.15 L: 1144.50 C: 1145.15
+2026-12-28 19:45:21,218 [INFO] [15m] Closed bar [19:30]: O: 1144.90 H: 1145.15 L: 1144.00 C: 1145.15
+2026-12-28 19:45:24,505 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1145.15 | 19:45:24 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 19:45:57,316 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1145.15 | 19:45:57 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 19:46:30,164 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1145.00 | 19:46:29 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 19:46:49,895 [WARNING] ⚠️ Quote frozen at ₹1145.00 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 19:47:02,999 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1145.00 (STALE) | 19:47:02 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 19:47:29,728 [INFO] ✅ Quote moving again.
+2026-12-28 19:47:33,009 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.85 | 19:47:32 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 19:48:02,900 [INFO] [3m] Closed bar [19:45]: O: 1145.00 H: 1145.00 L: 1144.85 C: 1144.85
+2026-12-28 19:48:02,903 [INFO] 🚀 [3m] SIGNAL: SELL via RESISTANCE REJECTION (RED LINE) | COPPER FUT 31 DEC 26 | qty 1
+2026-12-28 19:48:03,700 [INFO] Upstox Order API Response [403]: {'status': 'error', 'errors': [{'errorCode': 'UDAPI1154', 'message': 'Access to this API is blocked due to static IP restrictions. Reason: The configured static IP (144.225.33.38, 80.225.198.238) does not match the request origin IP (172.134.221.65).', 'propertyPath': None, 'invalidValue': None, 'error_code': 'UDAPI1154', 'property_path': None, 'invalid_value': None}]}
+2026-12-28 19:48:03,701 [ERROR] ❌ Order Rejected by Upstox: Access to this API is blocked due to static IP restrictions. Reason: The configured static IP (144.225.33.38, 80.225.198.238) does not match the request origin IP (172.134.221.65).
+2026-12-28 19:48:03,701 [ERROR] ❌ [3m] Entry failed for COPPER FUT 31 DEC 26.
+2026-12-28 19:48:06,980 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.85 | 19:48:06 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 19:48:20,120 [WARNING] ⚠️ Quote frozen at ₹1144.85 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 19:48:39,915 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.85 (STALE) | 19:48:39 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 19:49:13,104 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.85 (STALE) | 19:49:12 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 19:49:29,505 [INFO] ✅ Quote moving again.
+2026-12-28 19:49:45,890 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.40 | 19:49:45 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 19:50:03,742 [INFO] [5m] Closed bar [19:45]: O: 1145.00 H: 1145.00 L: 1144.40 C: 1144.40
+2026-12-28 19:50:16,892 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.40 | 19:50:16 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 19:50:20,173 [WARNING] ⚠️ Quote frozen at ₹1144.40 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 19:50:49,701 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.40 (STALE) | 19:50:49 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 19:51:03,193 [INFO] [3m] Closed bar [19:48]: O: 1144.85 H: 1144.85 L: 1144.40 C: 1144.40
+2026-12-28 19:51:03,196 [WARNING] [3m] SELL via RESISTANCE REJECTION (RED LINE) ignored: quote is frozen.
+2026-12-28 19:51:20,080 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.40 (STALE) | 19:51:19 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 19:51:53,005 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.40 (STALE) | 19:51:52 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 19:52:25,865 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.40 (STALE) | 19:52:25 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 19:52:58,693 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.40 (STALE) | 19:52:58 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 19:53:31,601 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.40 (STALE) | 19:53:31 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 19:54:07,939 [INFO] [3m] Closed bar [19:51]: O: 1144.40 H: 1144.40 L: 1144.40 C: 1144.40
+2026-12-28 19:54:11,223 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.40 (STALE) | 19:54:10 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 19:54:41,258 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.40 (STALE) | 19:54:40 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 19:55:01,366 [INFO] [5m] Closed bar [19:50]: O: 1144.40 H: 1144.40 L: 1144.40 C: 1144.40
+2026-12-28 19:55:01,368 [INFO] 🟦 [5m] NEW UPPER RESISTANCE from 18:40 @ ₹1147.50 | Current: ₹1146.77
+2026-12-28 19:55:14,488 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.40 (STALE) | 19:55:14 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 19:55:47,307 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.40 (STALE) | 19:55:47 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 19:56:20,163 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.40 (STALE) | 19:56:19 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 19:56:50,247 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.40 (STALE) | 19:56:49 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 19:57:03,743 [INFO] [3m] Closed bar [19:54]: O: 1144.40 H: 1144.40 L: 1144.40 C: 1144.40
+2026-12-28 19:57:23,468 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.40 (STALE) | 19:57:23 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 19:57:53,486 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.40 (STALE) | 19:57:52 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 19:58:26,282 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.40 (STALE) | 19:58:26 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 19:58:42,752 [INFO] ✅ Quote moving again.
+2026-12-28 19:58:59,135 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.55 | 19:58:58 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 19:59:31,923 [WARNING] ⚠️ Quote frozen at ₹1144.55 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 19:59:31,923 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.55 (STALE) | 19:59:31 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:00:01,996 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.55 (STALE) | 20:00:01 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:00:02,425 [INFO] [3m] Closed bar [19:57]: O: 1144.40 H: 1144.55 L: 1144.40 C: 1144.55
+2026-12-28 20:00:02,427 [INFO] [5m] Closed bar [19:55]: O: 1144.40 H: 1144.55 L: 1144.40 C: 1144.55
+2026-12-28 20:00:02,429 [INFO] [15m] Closed bar [19:45]: O: 1145.00 H: 1145.00 L: 1144.40 C: 1144.55
+2026-12-28 20:00:32,034 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.55 (STALE) | 20:00:31 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:00:38,606 [INFO] ✅ Quote moving again.
+2026-12-28 20:01:04,938 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.40 | 20:01:04 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:01:27,944 [WARNING] ⚠️ Quote frozen at ₹1144.40 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 20:01:37,792 [INFO] ✅ Quote moving again.
+2026-12-28 20:01:37,793 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.25 | 20:01:37 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:02:07,861 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.00 | 20:02:07 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:02:40,759 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.20 | 20:02:40 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:03:01,574 [INFO] [3m] Closed bar [20:00]: O: 1144.40 H: 1144.40 L: 1144.00 C: 1144.00
+2026-12-28 20:03:01,576 [INFO] 🚀 [3m] SIGNAL: SELL via RESISTANCE REJECTION (RED LINE) | COPPER FUT 31 DEC 26 | qty 1
+2026-12-28 20:03:02,196 [INFO] Upstox Order API Response [403]: {'status': 'error', 'errors': [{'errorCode': 'UDAPI1154', 'message': 'Access to this API is blocked due to static IP restrictions. Reason: The configured static IP (144.225.33.38, 80.225.198.238) does not match the request origin IP (172.134.221.65).', 'propertyPath': None, 'invalidValue': None, 'error_code': 'UDAPI1154', 'property_path': None, 'invalid_value': None}]}
+2026-12-28 20:03:02,196 [ERROR] ❌ Order Rejected by Upstox: Access to this API is blocked due to static IP restrictions. Reason: The configured static IP (144.225.33.38, 80.225.198.238) does not match the request origin IP (172.134.221.65).
+2026-12-28 20:03:02,197 [ERROR] ❌ [3m] Entry failed for COPPER FUT 31 DEC 26.
+2026-12-28 20:03:12,046 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.00 | 20:03:11 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:03:41,612 [WARNING] ⚠️ Quote frozen at ₹1144.00 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 20:03:44,891 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.00 (STALE) | 20:03:44 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:04:17,818 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.00 (STALE) | 20:04:17 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:04:51,217 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.00 (STALE) | 20:04:50 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:05:01,607 [INFO] [5m] Closed bar [20:00]: O: 1144.40 H: 1144.40 L: 1144.00 C: 1144.00
+2026-12-28 20:05:01,608 [WARNING] [5m] SELL via RESISTANCE REJECTION (RED LINE) ignored: quote is frozen.
+2026-12-28 20:05:21,316 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.00 (STALE) | 20:05:21 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:05:41,018 [INFO] ✅ Quote moving again.
+2026-12-28 20:05:54,156 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.90 | 20:05:53 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:06:01,097 [INFO] [3m] Closed bar [20:03]: O: 1144.00 H: 1144.00 L: 1143.90 C: 1143.90
+2026-12-28 20:06:01,099 [INFO] 🟥 [3m] NEW LOWER SUPPORT from 19:21 @ ₹1143.25 | Current: ₹1143.72
+2026-12-28 20:06:01,100 [INFO] 🚀 [3m] SIGNAL: SELL via RESISTANCE REJECTION (RED LINE) | COPPER FUT 31 DEC 26 | qty 1
+2026-12-28 20:06:01,813 [INFO] Upstox Order API Response [403]: {'status': 'error', 'errors': [{'errorCode': 'UDAPI1154', 'message': 'Access to this API is blocked due to static IP restrictions. Reason: The configured static IP (144.225.33.38, 80.225.198.238) does not match the request origin IP (172.134.221.65).', 'propertyPath': None, 'invalidValue': None, 'error_code': 'UDAPI1154', 'property_path': None, 'invalid_value': None}]}
+2026-12-28 20:06:01,813 [ERROR] ❌ Order Rejected by Upstox: Access to this API is blocked due to static IP restrictions. Reason: The configured static IP (144.225.33.38, 80.225.198.238) does not match the request origin IP (172.134.221.65).
+2026-12-28 20:06:01,814 [ERROR] ❌ [3m] Entry failed for COPPER FUT 31 DEC 26.
+2026-12-28 20:06:25,136 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.00 | 20:06:24 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:06:57,990 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.85 | 20:06:57 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:07:18,147 [WARNING] ⚠️ Quote frozen at ₹1143.85 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 20:07:31,264 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.85 (STALE) | 20:07:30 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:07:34,537 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 1)
+2026-12-28 20:07:55,610 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 10)
+2026-12-28 20:08:18,505 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 20)
+2026-12-28 20:08:41,334 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 30)
+2026-12-28 20:09:04,575 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 40)
+2026-12-28 20:09:27,888 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 50)
+2026-12-28 20:09:50,737 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 60)
+2026-12-28 20:10:13,737 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 70)
+2026-12-28 20:10:36,645 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 80)
+2026-12-28 20:10:59,525 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 90)
+2026-12-28 20:11:22,414 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 100)
+2026-12-28 20:11:45,235 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 110)
+2026-12-28 20:12:08,085 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 120)
+2026-12-28 20:12:30,915 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 130)
+2026-12-28 20:12:53,978 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 140)
+2026-12-28 20:13:16,793 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 150)
+2026-12-28 20:13:39,701 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 160)
+2026-12-28 20:14:02,453 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 170)
+2026-12-28 20:14:25,724 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 180)
+2026-12-28 20:14:48,577 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 190)
+2026-12-28 20:14:50,922 [INFO] ✅ Connection restored after 190 failed spot polls.
+2026-12-28 20:14:50,923 [INFO] ✅ Quote moving again.
+2026-12-28 20:14:50,923 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.10 | 20:14:50 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:14:51,049 [INFO] [3m] Closed bar [20:06]: O: 1143.90 H: 1144.00 L: 1143.85 C: 1143.85 (polled)
+2026-12-28 20:14:51,049 [ERROR] [3m] Closed-bar mismatch; skipping signal evaluation for this bar.
+2026-12-28 20:14:51,049 [INFO] [5m] Closed bar [20:05]: O: 1143.90 H: 1144.00 L: 1142.95 C: 1143.70
+2026-12-28 20:14:51,051 [INFO] 🚀 [5m] SIGNAL: SELL via RESISTANCE REJECTION (RED LINE) | COPPER FUT 31 DEC 26 | qty 1
+2026-12-28 20:14:51,676 [INFO] Upstox Order API Response [403]: {'status': 'error', 'errors': [{'errorCode': 'UDAPI1154', 'message': 'Access to this API is blocked due to static IP restrictions. Reason: The configured static IP (144.225.33.38, 80.225.198.238) does not match the request origin IP (172.134.221.65).', 'propertyPath': None, 'invalidValue': None, 'error_code': 'UDAPI1154', 'property_path': None, 'invalid_value': None}]}
+2026-12-28 20:14:51,677 [ERROR] ❌ Order Rejected by Upstox: Access to this API is blocked due to static IP restrictions. Reason: The configured static IP (144.225.33.38, 80.225.198.238) does not match the request origin IP (172.134.221.65).
+2026-12-28 20:14:51,677 [ERROR] ❌ [5m] Entry failed for COPPER FUT 31 DEC 26.
+2026-12-28 20:15:17,193 [INFO] [3m] Closed bar [20:12]: O: 1143.85 H: 1144.10 L: 1143.70 C: 1144.10
+2026-12-28 20:15:17,195 [INFO] [5m] Closed bar [20:10]: O: 1143.80 H: 1144.10 L: 1143.70 C: 1144.10
+2026-12-28 20:15:17,196 [INFO] [15m] Closed bar [20:00]: O: 1144.40 H: 1144.40 L: 1142.95 C: 1144.10
+2026-12-28 20:15:23,773 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.10 | 20:15:23 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:15:56,689 [WARNING] ⚠️ Quote frozen at ₹1144.10 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 20:15:56,690 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.10 (STALE) | 20:15:56 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:16:29,971 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.10 (STALE) | 20:16:29 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:17:02,819 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.10 (STALE) | 20:17:02 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:17:35,631 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.10 (STALE) | 20:17:35 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:18:02,738 [INFO] [3m] Closed bar [20:15]: O: 1144.10 H: 1144.10 L: 1144.10 C: 1144.10
+2026-12-28 20:18:06,020 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.10 (STALE) | 20:18:05 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:18:38,808 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.10 (STALE) | 20:18:38 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:18:45,383 [INFO] ✅ Quote moving again.
+2026-12-28 20:19:11,603 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.85 | 20:19:11 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:19:41,694 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.60 | 20:19:41 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:20:21,677 [WARNING] [5m] Official candle for [20:15] not published yet; using polled bar for it.
+2026-12-28 20:20:21,683 [INFO] [5m] Closed bar [20:15]: O: 1144.10 H: 1144.10 L: 1143.60 C: 1143.60 (polled)
+2026-12-28 20:20:21,685 [WARNING] [5m] SELL via RESISTANCE REJECTION (RED LINE) ignored: bar was built across a data gap.
+2026-12-28 20:20:24,983 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.60 | 20:20:24 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:20:45,288 [WARNING] ⚠️ Quote frozen at ₹1143.60 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 20:20:55,137 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.60 (STALE) | 20:20:54 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:21:02,113 [INFO] [3m] Closed bar [20:18]: O: 1143.85 H: 1143.90 L: 1143.60 C: 1143.60
+2026-12-28 20:21:02,115 [WARNING] [3m] SELL via RESISTANCE REJECTION (RED LINE) ignored: quote is frozen.
+2026-12-28 20:21:28,421 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.60 (STALE) | 20:21:28 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:22:01,316 [INFO] ✅ Quote moving again.
+2026-12-28 20:22:01,316 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.50 | 20:22:01 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:22:34,194 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.50 | 20:22:33 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:22:50,630 [WARNING] ⚠️ Quote frozen at ₹1143.50 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 20:23:07,596 [INFO] ✅ Quote moving again.
+2026-12-28 20:23:07,596 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.55 | 20:23:06 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:23:40,518 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.60 | 20:23:40 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:24:00,637 [INFO] [3m] Closed bar [20:21]: O: 1143.50 H: 1143.90 L: 1143.50 C: 1143.90
+2026-12-28 20:24:13,798 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.90 | 20:24:13 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:24:43,438 [WARNING] ⚠️ Quote frozen at ₹1143.90 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 20:24:46,774 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.90 (STALE) | 20:24:46 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:25:03,577 [INFO] [5m] Closed bar [20:20]: O: 1143.60 H: 1143.90 L: 1143.50 C: 1143.90
+2026-12-28 20:25:06,861 [INFO] ✅ Quote moving again.
+2026-12-28 20:25:20,038 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.55 | 20:25:19 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:25:53,098 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.55 | 20:25:52 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:25:56,379 [WARNING] ⚠️ Quote frozen at ₹1143.55 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 20:26:26,081 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.55 (STALE) | 20:26:25 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:26:56,114 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.55 (STALE) | 20:26:55 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:27:03,030 [INFO] [3m] Closed bar [20:24]: O: 1143.90 H: 1143.90 L: 1143.55 C: 1143.55
+2026-12-28 20:27:03,032 [WARNING] [3m] SELL via RESISTANCE REJECTION (RED LINE) ignored: quote is frozen.
+2026-12-28 20:27:19,481 [INFO] ✅ Quote moving again.
+2026-12-28 20:27:26,122 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.60 | 20:27:25 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:27:59,062 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.50 | 20:27:58 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:28:31,930 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.50 | 20:28:31 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:28:35,211 [WARNING] ⚠️ Quote frozen at ₹1143.50 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 20:29:02,640 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.50 (STALE) | 20:29:02 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:29:35,536 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.50 (STALE) | 20:29:35 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:29:58,540 [INFO] ✅ Quote moving again.
+2026-12-28 20:30:02,192 [INFO] [3m] Closed bar [20:27]: O: 1143.60 H: 1143.60 L: 1143.40 C: 1143.40
+2026-12-28 20:30:02,194 [INFO] 🚀 [3m] SIGNAL: SELL via RESISTANCE REJECTION (RED LINE) | COPPER FUT 31 DEC 26 | qty 1
+2026-12-28 20:30:03,295 [INFO] Upstox Order API Response [403]: {'status': 'error', 'errors': [{'errorCode': 'UDAPI1154', 'message': 'Access to this API is blocked due to static IP restrictions. Reason: The configured static IP (144.225.33.38, 80.225.198.238) does not match the request origin IP (172.134.221.65).', 'propertyPath': None, 'invalidValue': None, 'error_code': 'UDAPI1154', 'property_path': None, 'invalid_value': None}]}
+2026-12-28 20:30:03,295 [ERROR] ❌ Order Rejected by Upstox: Access to this API is blocked due to static IP restrictions. Reason: The configured static IP (144.225.33.38, 80.225.198.238) does not match the request origin IP (172.134.221.65).
+2026-12-28 20:30:03,295 [ERROR] ❌ [3m] Entry failed for COPPER FUT 31 DEC 26.
+2026-12-28 20:30:03,296 [INFO] [5m] Closed bar [20:25]: O: 1143.55 H: 1143.60 L: 1143.40 C: 1143.40
+2026-12-28 20:30:03,297 [INFO] 🚀 [5m] SIGNAL: SELL via RESISTANCE REJECTION (RED LINE) | COPPER FUT 31 DEC 26 | qty 1
+2026-12-28 20:30:03,925 [INFO] Upstox Order API Response [403]: {'status': 'error', 'errors': [{'errorCode': 'UDAPI1154', 'message': 'Access to this API is blocked due to static IP restrictions. Reason: The configured static IP (144.225.33.38, 80.225.198.238) does not match the request origin IP (172.134.221.65).', 'propertyPath': None, 'invalidValue': None, 'error_code': 'UDAPI1154', 'property_path': None, 'invalid_value': None}]}
+2026-12-28 20:30:03,925 [ERROR] ❌ Order Rejected by Upstox: Access to this API is blocked due to static IP restrictions. Reason: The configured static IP (144.225.33.38, 80.225.198.238) does not match the request origin IP (172.134.221.65).
+2026-12-28 20:30:03,926 [ERROR] ❌ [5m] Entry failed for COPPER FUT 31 DEC 26.
+2026-12-28 20:30:03,926 [INFO] [15m] Closed bar [20:15]: O: 1144.10 H: 1144.10 L: 1143.40 C: 1143.40
+2026-12-28 20:30:07,233 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.40 | 20:30:06 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:30:37,377 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.40 | 20:30:37 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:30:50,602 [WARNING] ⚠️ Quote frozen at ₹1143.40 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 20:31:10,933 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.40 (STALE) | 20:31:10 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:31:43,873 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.40 (STALE) | 20:31:43 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:31:47,157 [INFO] ✅ Quote moving again.
+2026-12-28 20:32:13,928 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.65 | 20:32:13 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:32:36,944 [WARNING] ⚠️ Quote frozen at ₹1143.65 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 20:32:43,974 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.65 (STALE) | 20:32:43 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:33:07,333 [INFO] [3m] Closed bar [20:30]: O: 1143.40 H: 1143.65 L: 1143.40 C: 1143.65
+2026-12-28 20:33:17,207 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.65 (STALE) | 20:33:16 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:33:23,808 [INFO] ✅ Quote moving again.
+2026-12-28 20:33:50,145 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.50 | 20:33:49 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:34:13,163 [WARNING] ⚠️ Quote frozen at ₹1143.50 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 20:34:23,075 [INFO] ✅ Quote moving again.
+2026-12-28 20:34:23,075 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.65 | 20:34:22 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:34:56,015 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.65 | 20:34:55 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:35:02,970 [INFO] [5m] Closed bar [20:30]: O: 1143.40 H: 1143.65 L: 1143.40 C: 1143.65
+2026-12-28 20:35:13,542 [WARNING] ⚠️ Quote frozen at ₹1143.65 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 20:35:26,746 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.65 (STALE) | 20:35:26 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:35:33,333 [INFO] ✅ Quote moving again.
+2026-12-28 20:35:59,609 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.60 | 20:35:59 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:36:03,305 [INFO] [3m] Closed bar [20:33]: O: 1143.50 H: 1143.65 L: 1143.50 C: 1143.60
+2026-12-28 20:36:23,085 [WARNING] ⚠️ Quote frozen at ₹1143.60 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 20:36:29,676 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.60 (STALE) | 20:36:29 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:36:56,520 [INFO] ✅ Quote moving again.
+2026-12-28 20:36:59,791 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.25 | 20:36:59 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:37:32,730 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.25 | 20:37:32 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:37:45,915 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 1)
+2026-12-28 20:38:06,503 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 10)
+2026-12-28 20:38:29,523 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 20)
+2026-12-28 20:38:53,037 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 30)
+2026-12-28 20:39:15,953 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 40)
+2026-12-28 20:39:38,815 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 50)
+2026-12-28 20:40:01,698 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 60)
+2026-12-28 20:40:24,679 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 70)
+2026-12-28 20:40:47,526 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 80)
+2026-12-28 20:41:10,400 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 90)
+2026-12-28 20:41:33,716 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 100)
+2026-12-28 20:41:56,728 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 110)
+2026-12-28 20:42:19,564 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 120)
+2026-12-28 20:42:42,368 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 130)
+2026-12-28 20:43:05,779 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 140)
+2026-12-28 20:43:28,583 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 150)
+2026-12-28 20:43:51,515 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 160)
+2026-12-28 20:44:14,440 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 170)
+2026-12-28 20:44:37,432 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 180)
+2026-12-28 20:44:51,169 [INFO] ✅ Connection restored after 185 failed spot polls.
+2026-12-28 20:44:51,170 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.65 | 20:44:50 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:44:51,527 [INFO] [3m] Closed bar [20:36]: O: 1143.60 H: 1143.60 L: 1143.25 C: 1143.25 (polled)
+2026-12-28 20:44:51,527 [ERROR] [3m] Closed-bar mismatch; skipping signal evaluation for this bar.
+2026-12-28 20:44:51,527 [INFO] [5m] Closed bar [20:35]: O: 1143.60 H: 1143.75 L: 1143.25 C: 1143.40
+2026-12-28 20:44:51,528 [INFO] 🚀 [5m] SIGNAL: SELL via RESISTANCE REJECTION (RED LINE) | COPPER FUT 31 DEC 26 | qty 1
+2026-12-28 20:44:52,094 [INFO] Upstox Order API Response [403]: {'status': 'error', 'errors': [{'errorCode': 'UDAPI1154', 'message': 'Access to this API is blocked due to static IP restrictions. Reason: The configured static IP (144.225.33.38, 80.225.198.238) does not match the request origin IP (172.134.221.65).', 'propertyPath': None, 'invalidValue': None, 'error_code': 'UDAPI1154', 'property_path': None, 'invalid_value': None}]}
+2026-12-28 20:44:52,094 [ERROR] ❌ Order Rejected by Upstox: Access to this API is blocked due to static IP restrictions. Reason: The configured static IP (144.225.33.38, 80.225.198.238) does not match the request origin IP (172.134.221.65).
+2026-12-28 20:44:52,095 [ERROR] ❌ [5m] Entry failed for COPPER FUT 31 DEC 26.
+2026-12-28 20:45:22,701 [INFO] [3m] Closed bar [20:42]: O: 1143.65 H: 1143.65 L: 1143.65 C: 1143.65
+2026-12-28 20:45:22,704 [INFO] [5m] Closed bar [20:40]: O: 1143.35 H: 1143.70 L: 1143.35 C: 1143.65
+2026-12-28 20:45:22,705 [INFO] [15m] Closed bar [20:30]: O: 1143.40 H: 1143.75 L: 1143.25 C: 1143.65
+2026-12-28 20:45:25,998 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.65 | 20:45:25 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:45:56,170 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.75 | 20:45:55 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:46:29,189 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.75 | 20:46:28 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:46:39,028 [WARNING] ⚠️ Quote frozen at ₹1143.75 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 20:46:59,253 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.75 (STALE) | 20:46:58 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:47:19,090 [INFO] ✅ Quote moving again.
+2026-12-28 20:47:32,324 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.85 | 20:47:32 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:48:02,385 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.85 | 20:48:01 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:48:02,745 [INFO] [3m] Closed bar [20:45]: O: 1143.40 H: 1143.85 L: 1143.40 C: 1143.85
+2026-12-28 20:48:12,631 [WARNING] ⚠️ Quote frozen at ₹1143.85 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 20:48:32,386 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.85 (STALE) | 20:48:32 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:48:35,672 [INFO] ✅ Quote moving again.
+2026-12-28 20:49:05,373 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.90 | 20:49:05 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:49:25,200 [WARNING] ⚠️ Quote frozen at ₹1143.90 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 20:49:38,376 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.90 (STALE) | 20:49:38 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:49:41,656 [INFO] ✅ Quote moving again.
+2026-12-28 20:50:01,836 [INFO] [5m] Closed bar [20:45]: O: 1143.40 H: 1143.90 L: 1143.40 C: 1143.80
+2026-12-28 20:50:08,408 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.80 | 20:50:08 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:50:31,584 [WARNING] ⚠️ Quote frozen at ₹1143.80 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 20:50:38,159 [INFO] ✅ Quote moving again.
+2026-12-28 20:50:41,479 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.60 | 20:50:41 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:51:01,802 [INFO] [3m] Closed bar [20:48]: O: 1143.90 H: 1143.90 L: 1143.60 C: 1143.60
+2026-12-28 20:51:01,805 [INFO] 🟥 [3m] NEW LOWER SUPPORT from 20:06 @ ₹1142.95 | Current: ₹1143.33
+2026-12-28 20:51:01,805 [INFO] 🚀 [3m] SIGNAL: SELL via RESISTANCE REJECTION (RED LINE) | COPPER FUT 31 DEC 26 | qty 1
+2026-12-28 20:51:02,384 [INFO] Upstox Order API Response [403]: {'status': 'error', 'errors': [{'errorCode': 'UDAPI1154', 'message': 'Access to this API is blocked due to static IP restrictions. Reason: The configured static IP (144.225.33.38, 80.225.198.238) does not match the request origin IP (172.134.221.65).', 'propertyPath': None, 'invalidValue': None, 'error_code': 'UDAPI1154', 'property_path': None, 'invalid_value': None}]}
+2026-12-28 20:51:02,384 [ERROR] ❌ Order Rejected by Upstox: Access to this API is blocked due to static IP restrictions. Reason: The configured static IP (144.225.33.38, 80.225.198.238) does not match the request origin IP (172.134.221.65).
+2026-12-28 20:51:02,385 [ERROR] ❌ [3m] Entry failed for COPPER FUT 31 DEC 26.
+2026-12-28 20:51:12,293 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.60 | 20:51:11 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:51:28,814 [WARNING] ⚠️ Quote frozen at ₹1143.60 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 20:51:42,490 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.60 (STALE) | 20:51:41 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:52:15,576 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.60 (STALE) | 20:52:15 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:52:48,695 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.60 (STALE) | 20:52:48 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:53:21,566 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.60 (STALE) | 20:53:21 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:53:54,919 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.60 (STALE) | 20:53:54 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:54:01,865 [INFO] [3m] Closed bar [20:51]: O: 1143.60 H: 1143.60 L: 1143.60 C: 1143.60
+2026-12-28 20:54:28,120 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.60 (STALE) | 20:54:27 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:54:54,529 [INFO] ✅ Quote moving again.
+2026-12-28 20:55:01,134 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.55 | 20:55:00 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:55:02,091 [INFO] [5m] Closed bar [20:50]: O: 1143.60 H: 1143.60 L: 1143.55 C: 1143.55
+2026-12-28 20:55:02,093 [INFO] 🚀 [5m] SIGNAL: SELL via RESISTANCE REJECTION (RED LINE) | COPPER FUT 31 DEC 26 | qty 1
+2026-12-28 20:55:03,173 [INFO] Upstox Order API Response [403]: {'status': 'error', 'errors': [{'errorCode': 'UDAPI1154', 'message': 'Access to this API is blocked due to static IP restrictions. Reason: The configured static IP (144.225.33.38, 80.225.198.238) does not match the request origin IP (172.134.221.65).', 'propertyPath': None, 'invalidValue': None, 'error_code': 'UDAPI1154', 'property_path': None, 'invalid_value': None}]}
+2026-12-28 20:55:03,173 [ERROR] ❌ Order Rejected by Upstox: Access to this API is blocked due to static IP restrictions. Reason: The configured static IP (144.225.33.38, 80.225.198.238) does not match the request origin IP (172.134.221.65).
+2026-12-28 20:55:03,174 [ERROR] ❌ [5m] Entry failed for COPPER FUT 31 DEC 26.
+2026-12-28 20:55:32,914 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.55 | 20:55:32 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:55:46,187 [WARNING] ⚠️ Quote frozen at ₹1143.55 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 20:55:52,770 [INFO] ✅ Quote moving again.
+2026-12-28 20:56:05,968 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.80 | 20:56:05 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:56:38,873 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.90 | 20:56:38 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:57:02,263 [INFO] [3m] Closed bar [20:54]: O: 1143.55 H: 1144.00 L: 1143.40 C: 1143.90
+2026-12-28 20:57:02,266 [INFO] 🚀 [3m] SIGNAL: BUY via SUPPORT BOUNCE (GREEN LINE) | COPPER FUT 31 DEC 26 | qty 1
+2026-12-28 20:57:02,857 [INFO] Upstox Order API Response [403]: {'status': 'error', 'errors': [{'errorCode': 'UDAPI1154', 'message': 'Access to this API is blocked due to static IP restrictions. Reason: The configured static IP (144.225.33.38, 80.225.198.238) does not match the request origin IP (172.134.221.65).', 'propertyPath': None, 'invalidValue': None, 'error_code': 'UDAPI1154', 'property_path': None, 'invalid_value': None}]}
+2026-12-28 20:57:02,858 [ERROR] ❌ Order Rejected by Upstox: Access to this API is blocked due to static IP restrictions. Reason: The configured static IP (144.225.33.38, 80.225.198.238) does not match the request origin IP (172.134.221.65).
+2026-12-28 20:57:02,858 [ERROR] ❌ [3m] Entry failed for COPPER FUT 31 DEC 26.
+2026-12-28 20:57:09,443 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.35 | 20:57:09 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:57:39,537 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.35 | 20:57:38 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:58:09,626 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.20 | 20:58:09 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:58:42,714 [WARNING] ⚠️ Quote frozen at ₹1144.20 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 20:58:42,714 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.20 (STALE) | 20:58:42 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:59:15,676 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.20 (STALE) | 20:59:15 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 20:59:48,594 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.20 (STALE) | 20:59:48 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:00:02,099 [INFO] [3m] Closed bar [20:57]: O: 1144.00 H: 1144.35 L: 1144.00 C: 1144.20
+2026-12-28 21:00:02,101 [WARNING] [3m] BUY via SUPPORT BOUNCE (GREEN LINE) ignored: quote is frozen.
+2026-12-28 21:00:02,101 [INFO] [5m] Closed bar [20:55]: O: 1143.40 H: 1144.35 L: 1143.40 C: 1144.20
+2026-12-28 21:00:02,102 [INFO] [15m] Closed bar [20:45]: O: 1143.40 H: 1144.35 L: 1143.40 C: 1144.20
+2026-12-28 21:00:18,640 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.20 (STALE) | 21:00:18 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:00:31,813 [INFO] ✅ Quote moving again.
+2026-12-28 21:00:48,829 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.30 | 21:00:47 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:01:21,745 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.80 | 21:01:21 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:01:54,658 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.80 | 21:01:54 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:02:25,189 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.90 | 21:02:24 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:02:58,111 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.80 | 21:02:57 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:03:01,775 [INFO] [3m] Closed bar [21:00]: O: 1144.00 H: 1144.90 L: 1144.00 C: 1144.80
+2026-12-28 21:03:01,777 [INFO] 🚀 [3m] SIGNAL: BUY via SUPPORT BOUNCE (GREEN LINE) | COPPER FUT 31 DEC 26 | qty 1
+2026-12-28 21:03:02,444 [INFO] Upstox Order API Response [403]: {'status': 'error', 'errors': [{'errorCode': 'UDAPI1154', 'message': 'Access to this API is blocked due to static IP restrictions. Reason: The configured static IP (144.225.33.38, 80.225.198.238) does not match the request origin IP (172.134.221.65).', 'propertyPath': None, 'invalidValue': None, 'error_code': 'UDAPI1154', 'property_path': None, 'invalid_value': None}]}
+2026-12-28 21:03:02,444 [ERROR] ❌ Order Rejected by Upstox: Access to this API is blocked due to static IP restrictions. Reason: The configured static IP (144.225.33.38, 80.225.198.238) does not match the request origin IP (172.134.221.65).
+2026-12-28 21:03:02,445 [ERROR] ❌ [3m] Entry failed for COPPER FUT 31 DEC 26.
+2026-12-28 21:03:28,726 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.50 | 21:03:28 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:04:01,966 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.50 | 21:04:01 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:04:05,265 [WARNING] ⚠️ Quote frozen at ₹1144.50 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 21:04:34,906 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.50 (STALE) | 21:04:34 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:05:01,572 [INFO] [5m] Closed bar [21:00]: O: 1144.00 H: 1144.90 L: 1144.00 C: 1144.50
+2026-12-28 21:05:08,151 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.50 (STALE) | 21:05:07 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:05:38,337 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.50 (STALE) | 21:05:38 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:06:01,755 [INFO] [3m] Closed bar [21:03]: O: 1144.20 H: 1144.50 L: 1144.20 C: 1144.50
+2026-12-28 21:06:01,757 [WARNING] [3m] BUY via SUPPORT BOUNCE (GREEN LINE) ignored: quote is frozen.
+2026-12-28 21:06:11,613 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.50 (STALE) | 21:06:11 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:06:28,469 [INFO] ✅ Quote moving again.
+2026-12-28 21:06:41,636 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.80 | 21:06:41 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:07:14,611 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.70 | 21:07:14 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:07:37,656 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 1)
+2026-12-28 21:07:58,250 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 10)
+2026-12-28 21:08:21,138 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 20)
+2026-12-28 21:08:44,662 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 30)
+2026-12-28 21:09:07,661 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 40)
+2026-12-28 21:09:30,611 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 50)
+2026-12-28 21:09:53,879 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 60)
+2026-12-28 21:10:16,822 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 70)
+2026-12-28 21:10:39,739 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 80)
+2026-12-28 21:11:02,602 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 90)
+2026-12-28 21:11:25,523 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 100)
+2026-12-28 21:11:48,445 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 110)
+2026-12-28 21:12:11,358 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 120)
+2026-12-28 21:12:34,292 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 130)
+2026-12-28 21:12:57,153 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 140)
+2026-12-28 21:13:20,516 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 150)
+2026-12-28 21:13:43,377 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 160)
+2026-12-28 21:14:06,177 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 170)
+2026-12-28 21:14:29,006 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 180)
+2026-12-28 21:14:51,831 [INFO] ✅ Connection restored after 189 failed spot polls.
+2026-12-28 21:14:51,831 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1145.20 | 21:14:51 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:14:52,193 [INFO] [3m] Closed bar [21:06]: O: 1144.50 H: 1144.80 L: 1144.50 C: 1144.70 (polled)
+2026-12-28 21:14:52,193 [ERROR] [3m] Closed-bar mismatch; skipping signal evaluation for this bar.
+2026-12-28 21:14:52,193 [INFO] [5m] Closed bar [21:05]: O: 1144.50 H: 1145.00 L: 1144.50 C: 1145.00
+2026-12-28 21:15:22,765 [INFO] [3m] Closed bar [21:12]: O: 1145.40 H: 1145.40 L: 1145.20 C: 1145.20
+2026-12-28 21:15:22,767 [INFO] 🚀 [3m] SIGNAL: BUY via RESISTANCE BREAKOUT ('B') | COPPER FUT 31 DEC 26 | qty 1
+2026-12-28 21:15:23,377 [INFO] Upstox Order API Response [403]: {'status': 'error', 'errors': [{'errorCode': 'UDAPI1154', 'message': 'Access to this API is blocked due to static IP restrictions. Reason: The configured static IP (144.225.33.38, 80.225.198.238) does not match the request origin IP (172.134.221.65).', 'propertyPath': None, 'invalidValue': None, 'error_code': 'UDAPI1154', 'property_path': None, 'invalid_value': None}]}
+2026-12-28 21:15:23,377 [ERROR] ❌ Order Rejected by Upstox: Access to this API is blocked due to static IP restrictions. Reason: The configured static IP (144.225.33.38, 80.225.198.238) does not match the request origin IP (172.134.221.65).
+2026-12-28 21:15:23,378 [ERROR] ❌ [3m] Entry failed for COPPER FUT 31 DEC 26.
+2026-12-28 21:15:23,378 [INFO] [5m] Closed bar [21:10]: O: 1145.00 H: 1145.40 L: 1145.00 C: 1145.20
+2026-12-28 21:15:23,380 [INFO] [15m] Closed bar [21:00]: O: 1144.00 H: 1145.40 L: 1144.00 C: 1145.20
+2026-12-28 21:15:26,668 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1145.20 | 21:15:26 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:15:56,720 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1145.20 | 21:15:56 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:16:03,310 [WARNING] ⚠️ Quote frozen at ₹1145.20 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 21:16:29,553 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1145.20 (STALE) | 21:16:29 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:17:02,341 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1145.20 (STALE) | 21:17:02 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:17:22,082 [INFO] ✅ Quote moving again.
+2026-12-28 21:17:35,214 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1145.00 | 21:17:34 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:18:01,961 [INFO] [3m] Closed bar [21:15]: O: 1145.20 H: 1145.20 L: 1145.00 C: 1145.00
+2026-12-28 21:18:05,297 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1145.00 | 21:18:04 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:18:11,880 [WARNING] ⚠️ Quote frozen at ₹1145.00 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 21:18:38,184 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1145.00 (STALE) | 21:18:37 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:19:11,052 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1145.00 (STALE) | 21:19:10 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:19:43,898 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1145.00 (STALE) | 21:19:43 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:20:00,730 [INFO] [5m] Closed bar [21:15]: O: 1145.20 H: 1145.20 L: 1145.00 C: 1145.00
+2026-12-28 21:20:00,731 [INFO] 🟥 [5m] NEW LOWER SUPPORT from 20:05 @ ₹1142.95 | Current: ₹1143.51
+2026-12-28 21:20:00,731 [WARNING] [5m] SELL via RESISTANCE REJECTION (RED LINE) ignored: quote is frozen.
+2026-12-28 21:20:13,928 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1145.00 (STALE) | 21:20:13 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:20:44,043 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1145.00 (STALE) | 21:20:43 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:21:00,807 [INFO] [3m] Closed bar [21:18]: O: 1145.00 H: 1145.00 L: 1145.00 C: 1145.00
+2026-12-28 21:21:17,273 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1145.00 (STALE) | 21:21:16 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:21:50,144 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1145.00 (STALE) | 21:21:49 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:22:23,073 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1145.00 (STALE) | 21:22:22 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:22:56,046 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1145.00 (STALE) | 21:22:55 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:23:26,195 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1145.00 (STALE) | 21:23:25 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:23:49,251 [INFO] ✅ Quote moving again.
+2026-12-28 21:23:59,189 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.65 | 21:23:58 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:24:02,887 [INFO] [3m] Closed bar [21:21]: O: 1145.00 H: 1145.00 L: 1144.65 C: 1144.65
+2026-12-28 21:24:29,212 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.65 | 21:24:28 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:24:39,130 [WARNING] ⚠️ Quote frozen at ₹1144.65 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 21:25:02,153 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.65 (STALE) | 21:25:01 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:25:02,504 [INFO] [5m] Closed bar [21:20]: O: 1145.00 H: 1145.00 L: 1144.65 C: 1144.65
+2026-12-28 21:25:02,505 [WARNING] [5m] SELL via RESISTANCE REJECTION (RED LINE) ignored: quote is frozen.
+2026-12-28 21:25:32,290 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.65 (STALE) | 21:25:31 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:26:02,329 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.65 (STALE) | 21:26:02 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:26:35,282 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.65 (STALE) | 21:26:35 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:27:02,012 [INFO] [3m] Closed bar [21:24]: O: 1144.65 H: 1144.65 L: 1144.65 C: 1144.65
+2026-12-28 21:27:05,316 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.65 (STALE) | 21:27:05 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:27:35,440 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.65 (STALE) | 21:27:35 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:28:05,624 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.65 (STALE) | 21:28:05 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:28:28,664 [INFO] ✅ Quote moving again.
+2026-12-28 21:28:38,566 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1145.00 | 21:28:38 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:29:08,765 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.80 | 21:29:07 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:29:39,046 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.80 | 21:29:38 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:29:52,252 [WARNING] ⚠️ Quote frozen at ₹1144.80 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 21:30:02,492 [INFO] [3m] Closed bar [21:27]: O: 1144.65 H: 1145.00 L: 1144.65 C: 1144.80
+2026-12-28 21:30:02,495 [WARNING] [3m] BUY via SUPPORT BOUNCE (GREEN LINE) ignored: quote is frozen.
+2026-12-28 21:30:02,495 [INFO] [5m] Closed bar [21:25]: O: 1144.65 H: 1145.00 L: 1144.65 C: 1144.80
+2026-12-28 21:30:02,496 [WARNING] [5m] BUY via SUPPORT BOUNCE (GREEN LINE) ignored: quote is frozen.
+2026-12-28 21:30:02,496 [INFO] [15m] Closed bar [21:15]: O: 1145.20 H: 1145.20 L: 1144.65 C: 1144.80
+2026-12-28 21:30:09,111 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.80 (STALE) | 21:30:08 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:30:39,432 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.80 (STALE) | 21:30:38 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:31:12,630 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.80 (STALE) | 21:31:12 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:31:45,840 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.80 (STALE) | 21:31:45 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:32:16,025 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.80 (STALE) | 21:32:15 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:32:49,017 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.80 (STALE) | 21:32:48 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:33:03,110 [INFO] [3m] Closed bar [21:30]: O: 1144.80 H: 1144.80 L: 1144.80 C: 1144.80
+2026-12-28 21:33:19,528 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.80 (STALE) | 21:33:19 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:33:32,654 [INFO] ✅ Quote moving again.
+2026-12-28 21:33:49,576 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.70 | 21:33:49 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:34:22,461 [WARNING] ⚠️ Quote frozen at ₹1144.70 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 21:34:22,461 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.70 (STALE) | 21:34:22 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:34:38,858 [INFO] ✅ Quote moving again.
+2026-12-28 21:34:55,277 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.60 | 21:34:54 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:35:02,213 [INFO] [5m] Closed bar [21:30]: O: 1144.80 H: 1144.80 L: 1144.60 C: 1144.60
+2026-12-28 21:35:02,215 [INFO] 🚀 [5m] SIGNAL: SELL via RESISTANCE REJECTION (RED LINE) | COPPER FUT 31 DEC 26 | qty 1
+2026-12-28 21:35:02,798 [INFO] Upstox Order API Response [403]: {'status': 'error', 'errors': [{'errorCode': 'UDAPI1154', 'message': 'Access to this API is blocked due to static IP restrictions. Reason: The configured static IP (144.225.33.38, 80.225.198.238) does not match the request origin IP (172.134.221.65).', 'propertyPath': None, 'invalidValue': None, 'error_code': 'UDAPI1154', 'property_path': None, 'invalid_value': None}]}
+2026-12-28 21:35:02,798 [ERROR] ❌ Order Rejected by Upstox: Access to this API is blocked due to static IP restrictions. Reason: The configured static IP (144.225.33.38, 80.225.198.238) does not match the request origin IP (172.134.221.65).
+2026-12-28 21:35:02,799 [ERROR] ❌ [5m] Entry failed for COPPER FUT 31 DEC 26.
+2026-12-28 21:35:25,898 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.25 | 21:35:25 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:35:58,725 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.20 | 21:35:58 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:36:02,886 [INFO] [3m] Closed bar [21:33]: O: 1144.70 H: 1144.70 L: 1144.20 C: 1144.20
+2026-12-28 21:36:29,687 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.30 | 21:36:29 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:37:00,013 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.30 | 21:36:59 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:37:19,860 [WARNING] ⚠️ Quote frozen at ₹1144.30 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 21:37:33,116 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 1)
+2026-12-28 21:37:53,799 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 10)
+2026-12-28 21:38:16,874 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 20)
+2026-12-28 21:38:39,766 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 30)
+2026-12-28 21:39:02,683 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 40)
+2026-12-28 21:39:25,501 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 50)
+2026-12-28 21:39:48,306 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 60)
+2026-12-28 21:40:11,226 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 70)
+2026-12-28 21:40:34,302 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 80)
+2026-12-28 21:40:57,161 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 90)
+2026-12-28 21:41:20,015 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 100)
+2026-12-28 21:41:43,367 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 110)
+2026-12-28 21:42:06,182 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 120)
+2026-12-28 21:42:29,539 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 130)
+2026-12-28 21:42:52,338 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 140)
+2026-12-28 21:43:15,182 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 150)
+2026-12-28 21:43:38,009 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 160)
+2026-12-28 21:44:00,823 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 170)
+2026-12-28 21:44:23,685 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 180)
+2026-12-28 21:44:46,518 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 190)
+2026-12-28 21:44:51,083 [INFO] ✅ Connection restored after 191 failed spot polls.
+2026-12-28 21:44:51,084 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.30 (STALE) | 21:44:50 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:44:51,421 [INFO] [3m] Closed bar [21:36]: O: 1144.20 H: 1144.30 L: 1144.20 C: 1144.30 (polled)
+2026-12-28 21:44:51,421 [ERROR] [3m] Closed-bar mismatch; skipping signal evaluation for this bar.
+2026-12-28 21:44:51,421 [INFO] [5m] Closed bar [21:35]: O: 1144.25 H: 1144.30 L: 1144.20 C: 1144.30
+2026-12-28 21:44:51,422 [WARNING] [5m] BUY via SUPPORT BOUNCE (GREEN LINE) ignored: quote is frozen.
+2026-12-28 21:45:21,888 [INFO] [3m] Closed bar [21:42]: O: 1144.30 H: 1144.30 L: 1144.30 C: 1144.30
+2026-12-28 21:45:21,890 [INFO] [5m] Closed bar [21:40]: O: 1144.30 H: 1144.30 L: 1144.30 C: 1144.30
+2026-12-28 21:45:21,892 [INFO] [15m] Closed bar [21:30]: O: 1144.80 H: 1144.80 L: 1144.20 C: 1144.30
+2026-12-28 21:45:25,173 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.30 (STALE) | 21:45:24 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:45:58,212 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.30 (STALE) | 21:45:57 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:46:31,281 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.30 (STALE) | 21:46:30 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:47:04,161 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.30 (STALE) | 21:47:03 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:47:14,519 [INFO] ✅ Quote moving again.
+2026-12-28 21:47:34,210 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.15 | 21:47:33 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:48:01,348 [INFO] [3m] Closed bar [21:45]: O: 1144.30 H: 1144.30 L: 1144.15 C: 1144.15
+2026-12-28 21:48:04,632 [WARNING] ⚠️ Quote frozen at ₹1144.15 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 21:48:04,633 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.15 (STALE) | 21:48:04 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:48:37,678 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.15 (STALE) | 21:48:37 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:49:10,528 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.15 (STALE) | 21:49:10 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:49:43,475 [INFO] ✅ Quote moving again.
+2026-12-28 21:49:43,475 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.35 | 21:49:43 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:50:16,415 [INFO] [5m] Closed bar [21:45]: O: 1144.30 H: 1144.35 L: 1144.10 C: 1144.10
+2026-12-28 21:50:16,417 [INFO] 🚀 [5m] SIGNAL: SELL via RESISTANCE REJECTION (RED LINE) | COPPER FUT 31 DEC 26 | qty 1
+2026-12-28 21:50:17,057 [INFO] Upstox Order API Response [403]: {'status': 'error', 'errors': [{'errorCode': 'UDAPI1154', 'message': 'Access to this API is blocked due to static IP restrictions. Reason: The configured static IP (144.225.33.38, 80.225.198.238) does not match the request origin IP (172.134.221.65).', 'propertyPath': None, 'invalidValue': None, 'error_code': 'UDAPI1154', 'property_path': None, 'invalid_value': None}]}
+2026-12-28 21:50:17,057 [ERROR] ❌ Order Rejected by Upstox: Access to this API is blocked due to static IP restrictions. Reason: The configured static IP (144.225.33.38, 80.225.198.238) does not match the request origin IP (172.134.221.65).
+2026-12-28 21:50:17,058 [ERROR] ❌ [5m] Entry failed for COPPER FUT 31 DEC 26.
+2026-12-28 21:50:20,338 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.10 | 21:50:20 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:50:50,529 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.10 | 21:50:50 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:51:00,768 [INFO] [3m] Closed bar [21:48]: O: 1144.15 H: 1144.35 L: 1144.10 C: 1144.10
+2026-12-28 21:51:04,050 [WARNING] ⚠️ Quote frozen at ₹1144.10 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 21:51:20,558 [INFO] ✅ Quote moving again.
+2026-12-28 21:51:20,558 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.15 | 21:51:20 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:51:53,505 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.15 | 21:51:53 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:52:09,996 [WARNING] ⚠️ Quote frozen at ₹1144.15 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 21:52:26,415 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.15 (STALE) | 21:52:26 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:52:59,406 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.15 (STALE) | 21:52:59 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:53:29,425 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.15 (STALE) | 21:53:29 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:54:02,451 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.15 (STALE) | 21:54:02 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:54:02,829 [INFO] [3m] Closed bar [21:51]: O: 1144.15 H: 1144.15 L: 1144.15 C: 1144.15
+2026-12-28 21:54:32,958 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.15 (STALE) | 21:54:32 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:55:02,965 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.15 (STALE) | 21:55:02 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:55:15,098 [INFO] [5m] Closed bar [21:50]: O: 1144.10 H: 1144.15 L: 1144.10 C: 1144.15
+2026-12-28 21:55:15,099 [WARNING] [5m] BUY via SUPPORT BOUNCE (GREEN LINE) ignored: quote is frozen.
+2026-12-28 21:55:34,916 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.15 (STALE) | 21:55:34 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:56:07,838 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.15 (STALE) | 21:56:07 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:56:41,261 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.15 (STALE) | 21:56:40 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:56:44,572 [INFO] ✅ Quote moving again.
+2026-12-28 21:57:01,385 [INFO] [3m] Closed bar [21:54]: O: 1144.15 H: 1144.15 L: 1144.00 C: 1144.00
+2026-12-28 21:57:01,387 [INFO] 🟦 [3m] NEW UPPER RESISTANCE from 21:12 @ ₹1145.40 | Current: ₹1145.15
+2026-12-28 21:57:01,387 [INFO] 🚀 [3m] SIGNAL: SELL via RESISTANCE REJECTION (RED LINE) | COPPER FUT 31 DEC 26 | qty 1
+2026-12-28 21:57:02,012 [INFO] Upstox Order API Response [403]: {'status': 'error', 'errors': [{'errorCode': 'UDAPI1154', 'message': 'Access to this API is blocked due to static IP restrictions. Reason: The configured static IP (144.225.33.38, 80.225.198.238) does not match the request origin IP (172.134.221.65).', 'propertyPath': None, 'invalidValue': None, 'error_code': 'UDAPI1154', 'property_path': None, 'invalid_value': None}]}
+2026-12-28 21:57:02,012 [ERROR] ❌ Order Rejected by Upstox: Access to this API is blocked due to static IP restrictions. Reason: The configured static IP (144.225.33.38, 80.225.198.238) does not match the request origin IP (172.134.221.65).
+2026-12-28 21:57:02,013 [ERROR] ❌ [3m] Entry failed for COPPER FUT 31 DEC 26.
+2026-12-28 21:57:11,892 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.00 | 21:57:11 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:57:34,889 [WARNING] ⚠️ Quote frozen at ₹1144.00 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 21:57:44,754 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.00 (STALE) | 21:57:44 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:58:14,900 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.00 (STALE) | 21:58:14 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:58:44,995 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.00 (STALE) | 21:58:44 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:59:01,479 [INFO] ✅ Quote moving again.
+2026-12-28 21:59:17,935 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.90 | 21:59:17 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 21:59:50,886 [WARNING] ⚠️ Quote frozen at ₹1143.90 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 21:59:50,886 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.90 (STALE) | 21:59:50 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:00:01,101 [INFO] [3m] Closed bar [21:57]: O: 1144.00 H: 1144.00 L: 1143.90 C: 1143.90
+2026-12-28 22:00:01,104 [WARNING] [3m] SELL via SUPPORT BREAKDOWN ('B') ignored: quote is frozen.
+2026-12-28 22:00:01,104 [INFO] [5m] Closed bar [21:55]: O: 1144.15 H: 1144.15 L: 1143.90 C: 1143.90
+2026-12-28 22:00:01,105 [WARNING] [5m] SELL via RESISTANCE REJECTION (RED LINE) ignored: quote is frozen.
+2026-12-28 22:00:01,105 [INFO] [15m] Closed bar [21:45]: O: 1144.30 H: 1144.35 L: 1143.90 C: 1143.90
+2026-12-28 22:00:20,961 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.90 (STALE) | 22:00:20 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:00:51,156 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.90 (STALE) | 22:00:50 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:00:54,445 [INFO] ✅ Quote moving again.
+2026-12-28 22:01:24,112 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.25 | 22:01:23 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:01:57,074 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.25 | 22:01:56 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:02:10,229 [WARNING] ⚠️ Quote frozen at ₹1144.25 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 22:02:27,141 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.25 (STALE) | 22:02:26 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:02:57,237 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.25 (STALE) | 22:02:56 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:03:01,006 [INFO] [3m] Closed bar [22:00]: O: 1144.10 H: 1144.25 L: 1144.00 C: 1144.25
+2026-12-28 22:03:10,900 [INFO] ✅ Quote moving again.
+2026-12-28 22:03:27,370 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.20 | 22:03:27 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:04:00,318 [WARNING] ⚠️ Quote frozen at ₹1144.20 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 22:04:00,318 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.20 (STALE) | 22:04:00 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:04:33,190 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.20 (STALE) | 22:04:32 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:05:03,126 [INFO] [5m] Closed bar [22:00]: O: 1144.10 H: 1144.25 L: 1144.00 C: 1144.20
+2026-12-28 22:05:03,128 [WARNING] [5m] BUY via SUPPORT BOUNCE (GREEN LINE) ignored: quote is frozen.
+2026-12-28 22:05:06,437 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.20 (STALE) | 22:05:06 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:05:39,439 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.20 (STALE) | 22:05:39 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:06:03,312 [INFO] [3m] Closed bar [22:03]: O: 1144.20 H: 1144.20 L: 1144.20 C: 1144.20
+2026-12-28 22:06:09,911 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.20 (STALE) | 22:06:09 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:06:39,474 [INFO] ✅ Quote moving again.
+2026-12-28 22:06:42,757 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.35 | 22:06:42 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:07:15,580 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.45 | 22:07:15 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:07:31,996 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 1)
+2026-12-28 22:07:52,520 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 10)
+2026-12-28 22:08:15,915 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 20)
+2026-12-28 22:08:39,300 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 30)
+2026-12-28 22:09:02,141 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 40)
+2026-12-28 22:09:25,183 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 50)
+2026-12-28 22:09:47,994 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 60)
+2026-12-28 22:10:10,886 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 70)
+2026-12-28 22:10:33,834 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 80)
+2026-12-28 22:10:57,278 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 90)
+2026-12-28 22:11:20,112 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 100)
+2026-12-28 22:11:43,025 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 110)
+2026-12-28 22:12:06,488 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 120)
+2026-12-28 22:12:29,539 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 130)
+2026-12-28 22:12:52,442 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 140)
+2026-12-28 22:13:15,862 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 150)
+2026-12-28 22:13:38,829 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 160)
+2026-12-28 22:14:01,745 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 170)
+2026-12-28 22:14:24,735 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 180)
+2026-12-28 22:14:47,686 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 190)
+2026-12-28 22:14:50,469 [INFO] ✅ Connection restored after 190 failed spot polls.
+2026-12-28 22:14:50,470 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.05 | 22:14:49 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:14:50,832 [INFO] [3m] Closed bar [22:06]: O: 1144.20 H: 1144.45 L: 1144.20 C: 1144.45 (polled)
+2026-12-28 22:14:50,833 [ERROR] [3m] Closed-bar mismatch; skipping signal evaluation for this bar.
+2026-12-28 22:14:50,833 [INFO] [5m] Closed bar [22:05]: O: 1144.20 H: 1144.45 L: 1144.05 C: 1144.05
+2026-12-28 22:14:50,834 [INFO] 🚀 [5m] SIGNAL: SELL via RESISTANCE REJECTION (RED LINE) | COPPER FUT 31 DEC 26 | qty 1
+2026-12-28 22:14:51,492 [INFO] Upstox Order API Response [403]: {'status': 'error', 'errors': [{'errorCode': 'UDAPI1154', 'message': 'Access to this API is blocked due to static IP restrictions. Reason: The configured static IP (144.225.33.38, 80.225.198.238) does not match the request origin IP (172.134.221.65).', 'propertyPath': None, 'invalidValue': None, 'error_code': 'UDAPI1154', 'property_path': None, 'invalid_value': None}]}
+2026-12-28 22:14:51,492 [ERROR] ❌ Order Rejected by Upstox: Access to this API is blocked due to static IP restrictions. Reason: The configured static IP (144.225.33.38, 80.225.198.238) does not match the request origin IP (172.134.221.65).
+2026-12-28 22:14:51,493 [ERROR] ❌ [5m] Entry failed for COPPER FUT 31 DEC 26.
+2026-12-28 22:15:22,127 [INFO] [3m] Closed bar [22:12]: O: 1144.05 H: 1144.05 L: 1144.05 C: 1144.05
+2026-12-28 22:15:22,129 [INFO] [5m] Closed bar [22:10]: O: 1144.45 H: 1144.45 L: 1144.05 C: 1144.05
+2026-12-28 22:15:22,131 [INFO] 🚀 [5m] SIGNAL: SELL via RESISTANCE REJECTION (RED LINE) | COPPER FUT 31 DEC 26 | qty 1
+2026-12-28 22:15:22,727 [INFO] Upstox Order API Response [403]: {'status': 'error', 'errors': [{'errorCode': 'UDAPI1154', 'message': 'Access to this API is blocked due to static IP restrictions. Reason: The configured static IP (144.225.33.38, 80.225.198.238) does not match the request origin IP (172.134.221.65).', 'propertyPath': None, 'invalidValue': None, 'error_code': 'UDAPI1154', 'property_path': None, 'invalid_value': None}]}
+2026-12-28 22:15:22,727 [ERROR] ❌ Order Rejected by Upstox: Access to this API is blocked due to static IP restrictions. Reason: The configured static IP (144.225.33.38, 80.225.198.238) does not match the request origin IP (172.134.221.65).
+2026-12-28 22:15:22,728 [ERROR] ❌ [5m] Entry failed for COPPER FUT 31 DEC 26.
+2026-12-28 22:15:22,728 [INFO] [15m] Closed bar [22:00]: O: 1144.10 H: 1144.45 L: 1144.00 C: 1144.05
+2026-12-28 22:15:26,052 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.05 | 22:15:25 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:15:59,192 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.45 | 22:15:58 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:16:32,196 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.45 | 22:16:31 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:16:45,399 [WARNING] ⚠️ Quote frozen at ₹1144.45 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 22:16:48,699 [INFO] ✅ Quote moving again.
+2026-12-28 22:17:05,152 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.70 | 22:17:04 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:17:35,339 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.75 | 22:17:35 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:18:02,509 [INFO] [3m] Closed bar [22:15]: O: 1144.45 H: 1144.90 L: 1144.05 C: 1144.90
+2026-12-28 22:18:05,798 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.90 | 22:18:05 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:18:39,280 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.25 | 22:18:38 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:19:12,301 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.25 | 22:19:12 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:19:25,464 [WARNING] ⚠️ Quote frozen at ₹1144.25 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 22:19:45,225 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.25 (STALE) | 22:19:44 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:20:02,140 [INFO] [5m] Closed bar [22:15]: O: 1144.45 H: 1144.90 L: 1144.05 C: 1144.25
+2026-12-28 22:20:02,141 [WARNING] [5m] SELL via RESISTANCE REJECTION (RED LINE) ignored: quote is frozen.
+2026-12-28 22:20:08,725 [INFO] ✅ Quote moving again.
+2026-12-28 22:20:15,298 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.50 | 22:20:15 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:20:45,460 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.25 | 22:20:45 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:21:02,804 [INFO] [3m] Closed bar [22:18]: O: 1144.25 H: 1144.50 L: 1144.25 C: 1144.25
+2026-12-28 22:21:16,035 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.25 | 22:21:15 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:21:19,331 [WARNING] ⚠️ Quote frozen at ₹1144.25 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 22:21:48,914 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.25 (STALE) | 22:21:48 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:22:19,109 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.25 (STALE) | 22:22:18 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:22:51,965 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.25 (STALE) | 22:22:51 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:23:01,828 [INFO] ✅ Quote moving again.
+2026-12-28 22:23:24,896 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.10 | 22:23:24 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:23:57,819 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.50 | 22:23:57 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:24:01,482 [INFO] [3m] Closed bar [22:21]: O: 1144.25 H: 1144.50 L: 1144.05 C: 1144.50
+2026-12-28 22:24:27,900 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.50 | 22:24:27 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:24:58,048 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.00 | 22:24:57 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:25:02,293 [INFO] [5m] Closed bar [22:20]: O: 1144.50 H: 1144.50 L: 1144.00 C: 1144.00
+2026-12-28 22:25:02,294 [INFO] 🟦 [5m] NEW UPPER RESISTANCE from 21:10 @ ₹1145.40 | Current: ₹1144.96
+2026-12-28 22:25:02,294 [INFO] 🚀 [5m] SIGNAL: SELL via SUPPORT BREAKDOWN ('B') | COPPER FUT 31 DEC 26 | qty 1
+2026-12-28 22:25:02,895 [INFO] Upstox Order API Response [403]: {'status': 'error', 'errors': [{'errorCode': 'UDAPI1154', 'message': 'Access to this API is blocked due to static IP restrictions. Reason: The configured static IP (144.225.33.38, 80.225.198.238) does not match the request origin IP (172.134.221.65).', 'propertyPath': None, 'invalidValue': None, 'error_code': 'UDAPI1154', 'property_path': None, 'invalid_value': None}]}
+2026-12-28 22:25:02,895 [ERROR] ❌ Order Rejected by Upstox: Access to this API is blocked due to static IP restrictions. Reason: The configured static IP (144.225.33.38, 80.225.198.238) does not match the request origin IP (172.134.221.65).
+2026-12-28 22:25:02,896 [ERROR] ❌ [5m] Entry failed for COPPER FUT 31 DEC 26.
+2026-12-28 22:25:29,393 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.10 | 22:25:29 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:26:02,409 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.10 | 22:26:02 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:26:15,601 [WARNING] ⚠️ Quote frozen at ₹1144.10 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 22:26:32,492 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.10 (STALE) | 22:26:32 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:27:02,522 [INFO] [3m] Closed bar [22:24]: O: 1144.40 H: 1144.40 L: 1144.00 C: 1144.10
+2026-12-28 22:27:02,525 [WARNING] [3m] SELL via RESISTANCE REJECTION (RED LINE) ignored: quote is frozen.
+2026-12-28 22:27:05,834 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.10 (STALE) | 22:27:05 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:27:38,731 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.10 (STALE) | 22:27:38 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:28:11,665 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.10 (STALE) | 22:28:11 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:28:41,754 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.10 (STALE) | 22:28:41 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:29:05,269 [INFO] ✅ Quote moving again.
+2026-12-28 22:29:11,851 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.05 | 22:29:11 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:29:44,765 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.05 | 22:29:44 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:30:01,229 [WARNING] ⚠️ Quote frozen at ₹1144.05 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 22:30:01,608 [INFO] [3m] Closed bar [22:27]: O: 1144.10 H: 1144.35 L: 1144.05 C: 1144.05
+2026-12-28 22:30:01,610 [WARNING] [3m] SELL via RESISTANCE REJECTION (RED LINE) ignored: quote is frozen.
+2026-12-28 22:30:01,610 [INFO] [5m] Closed bar [22:25]: O: 1144.10 H: 1144.35 L: 1144.05 C: 1144.05
+2026-12-28 22:30:01,611 [WARNING] [5m] SELL via RESISTANCE REJECTION (RED LINE) ignored: quote is frozen.
+2026-12-28 22:30:01,611 [INFO] [15m] Closed bar [22:15]: O: 1144.45 H: 1144.90 L: 1144.00 C: 1144.05
+2026-12-28 22:30:14,781 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.05 (STALE) | 22:30:14 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:30:47,883 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.05 (STALE) | 22:30:47 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:31:18,202 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.05 (STALE) | 22:31:17 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:31:48,367 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.05 (STALE) | 22:31:48 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:32:14,640 [INFO] ✅ Quote moving again.
+2026-12-28 22:32:21,234 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.10 | 22:32:20 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:32:51,335 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.10 | 22:32:51 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:33:01,650 [INFO] [3m] Closed bar [22:30]: O: 1144.05 H: 1144.10 L: 1144.05 C: 1144.10
+2026-12-28 22:33:04,962 [WARNING] ⚠️ Quote frozen at ₹1144.10 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 22:33:21,394 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1144.10 (STALE) | 22:33:21 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:33:54,286 [INFO] ✅ Quote moving again.
+2026-12-28 22:33:54,287 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.00 | 22:33:53 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:34:27,169 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.00 | 22:34:26 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:34:43,572 [WARNING] ⚠️ Quote frozen at ₹1143.00 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 22:34:50,586 [INFO] ✅ Quote moving again.
+2026-12-28 22:34:57,222 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.90 | 22:34:56 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:35:01,367 [INFO] [5m] Closed bar [22:30]: O: 1144.05 H: 1144.10 L: 1142.90 C: 1142.90
+2026-12-28 22:35:01,369 [INFO] 🚀 [5m] SIGNAL: SELL via RESISTANCE REJECTION (RED LINE) | COPPER FUT 31 DEC 26 | qty 1
+2026-12-28 22:35:03,454 [INFO] Upstox Order API Response [403]: {'status': 'error', 'errors': [{'errorCode': 'UDAPI1154', 'message': 'Access to this API is blocked due to static IP restrictions. Reason: The configured static IP (144.225.33.38, 80.225.198.238) does not match the request origin IP (172.134.221.65).', 'propertyPath': None, 'invalidValue': None, 'error_code': 'UDAPI1154', 'property_path': None, 'invalid_value': None}]}
+2026-12-28 22:35:03,454 [ERROR] ❌ Order Rejected by Upstox: Access to this API is blocked due to static IP restrictions. Reason: The configured static IP (144.225.33.38, 80.225.198.238) does not match the request origin IP (172.134.221.65).
+2026-12-28 22:35:03,455 [ERROR] ❌ [5m] Entry failed for COPPER FUT 31 DEC 26.
+2026-12-28 22:35:29,734 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.90 | 22:35:29 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:35:42,853 [WARNING] ⚠️ Quote frozen at ₹1142.90 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 22:35:46,236 [INFO] ✅ Quote moving again.
+2026-12-28 22:36:02,685 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.75 | 22:36:02 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:36:03,033 [INFO] [3m] Closed bar [22:33]: O: 1143.00 H: 1143.00 L: 1142.45 C: 1142.75
+2026-12-28 22:36:03,036 [INFO] 🚀 [3m] SIGNAL: SELL via RESISTANCE REJECTION (RED LINE) | COPPER FUT 31 DEC 26 | qty 1
+2026-12-28 22:36:04,059 [INFO] Upstox Order API Response [403]: {'status': 'error', 'errors': [{'errorCode': 'UDAPI1154', 'message': 'Access to this API is blocked due to static IP restrictions. Reason: The configured static IP (144.225.33.38, 80.225.198.238) does not match the request origin IP (172.134.221.65).', 'propertyPath': None, 'invalidValue': None, 'error_code': 'UDAPI1154', 'property_path': None, 'invalid_value': None}]}
+2026-12-28 22:36:04,059 [ERROR] ❌ Order Rejected by Upstox: Access to this API is blocked due to static IP restrictions. Reason: The configured static IP (144.225.33.38, 80.225.198.238) does not match the request origin IP (172.134.221.65).
+2026-12-28 22:36:04,060 [ERROR] ❌ [3m] Entry failed for COPPER FUT 31 DEC 26.
+2026-12-28 22:36:34,179 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.40 | 22:36:33 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:37:07,216 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.40 | 22:37:06 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:37:23,752 [WARNING] ⚠️ Quote frozen at ₹1142.40 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 22:37:40,300 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.40 (STALE) | 22:37:39 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:37:43,609 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 1)
+2026-12-28 22:38:04,817 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 10)
+2026-12-28 22:38:27,891 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 20)
+2026-12-28 22:38:50,793 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 30)
+2026-12-28 22:39:14,147 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 40)
+2026-12-28 22:39:36,987 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 50)
+2026-12-28 22:39:59,817 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 60)
+2026-12-28 22:40:22,705 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 70)
+2026-12-28 22:40:45,521 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 80)
+2026-12-28 22:41:08,356 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 90)
+2026-12-28 22:41:31,607 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 100)
+2026-12-28 22:41:54,425 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 110)
+2026-12-28 22:42:17,423 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 120)
+2026-12-28 22:42:40,229 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 130)
+2026-12-28 22:43:03,039 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 140)
+2026-12-28 22:43:26,257 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 150)
+2026-12-28 22:43:49,588 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 160)
+2026-12-28 22:44:12,506 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 170)
+2026-12-28 22:44:36,083 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 180)
+2026-12-28 22:44:52,242 [INFO] ✅ Connection restored after 186 failed spot polls.
+2026-12-28 22:44:52,243 [INFO] ✅ Quote moving again.
+2026-12-28 22:44:52,243 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.00 | 22:44:51 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:44:52,610 [INFO] [3m] Closed bar [22:36]: O: 1142.75 H: 1142.75 L: 1142.25 C: 1142.40 (polled)
+2026-12-28 22:44:52,610 [ERROR] [3m] Closed-bar mismatch; skipping signal evaluation for this bar.
+2026-12-28 22:44:52,610 [INFO] [5m] Closed bar [22:35]: O: 1142.60 H: 1142.75 L: 1142.25 C: 1142.60
+2026-12-28 22:45:23,230 [INFO] [3m] Closed bar [22:42]: O: 1142.95 H: 1143.00 L: 1142.95 C: 1142.95
+2026-12-28 22:45:23,233 [INFO] [5m] Closed bar [22:40]: O: 1142.60 H: 1143.00 L: 1142.60 C: 1142.95
+2026-12-28 22:45:23,234 [INFO] [15m] Closed bar [22:30]: O: 1144.05 H: 1144.10 L: 1142.25 C: 1142.95
+2026-12-28 22:45:26,523 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.00 | 22:45:26 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:45:59,524 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.65 | 22:45:59 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:46:29,605 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.65 | 22:46:29 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:46:46,103 [WARNING] ⚠️ Quote frozen at ₹1142.65 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 22:47:02,581 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.65 (STALE) | 22:47:02 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:47:35,565 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.65 (STALE) | 22:47:35 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:48:02,950 [INFO] [3m] Closed bar [22:45]: O: 1143.00 H: 1143.00 L: 1142.00 C: 1142.65
+2026-12-28 22:48:02,953 [WARNING] [3m] SELL via RESISTANCE REJECTION (RED LINE) ignored: quote is frozen.
+2026-12-28 22:48:06,253 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.65 (STALE) | 22:48:05 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:48:39,204 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.65 (STALE) | 22:48:38 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:49:09,289 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.65 (STALE) | 22:49:08 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:49:42,157 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.65 (STALE) | 22:49:41 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:50:02,191 [INFO] [5m] Closed bar [22:45]: O: 1143.00 H: 1143.00 L: 1142.00 C: 1142.65
+2026-12-28 22:50:02,193 [WARNING] [5m] SELL via RESISTANCE REJECTION (RED LINE) ignored: quote is frozen.
+2026-12-28 22:50:15,391 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.65 (STALE) | 22:50:15 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:50:48,305 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.65 (STALE) | 22:50:47 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:50:51,670 [INFO] ✅ Quote moving again.
+2026-12-28 22:51:01,884 [INFO] [3m] Closed bar [22:48]: O: 1142.65 H: 1142.85 L: 1142.65 C: 1142.85
+2026-12-28 22:51:18,733 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.85 | 22:51:18 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:51:41,738 [WARNING] ⚠️ Quote frozen at ₹1142.85 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 22:51:51,582 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.85 (STALE) | 22:51:51 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:52:11,254 [INFO] ✅ Quote moving again.
+2026-12-28 22:52:24,388 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.50 | 22:52:24 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:52:57,205 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.30 | 22:52:56 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:53:30,035 [WARNING] ⚠️ Quote frozen at ₹1142.30 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 22:53:30,035 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.30 (STALE) | 22:53:29 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:54:02,877 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.30 (STALE) | 22:54:02 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:54:03,253 [INFO] [3m] Closed bar [22:51]: O: 1142.85 H: 1142.85 L: 1142.30 C: 1142.30
+2026-12-28 22:54:03,256 [WARNING] [3m] SELL via RESISTANCE REJECTION (RED LINE) ignored: quote is frozen.
+2026-12-28 22:54:36,142 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.30 (STALE) | 22:54:35 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:54:59,127 [INFO] ✅ Quote moving again.
+2026-12-28 22:55:03,295 [INFO] [5m] Closed bar [22:50]: O: 1142.85 H: 1142.85 L: 1142.30 C: 1142.65
+2026-12-28 22:55:03,297 [INFO] 🚀 [5m] SIGNAL: SELL via RESISTANCE REJECTION (RED LINE) | COPPER FUT 31 DEC 26 | qty 1
+2026-12-28 22:55:03,967 [INFO] Upstox Order API Response [403]: {'status': 'error', 'errors': [{'errorCode': 'UDAPI1154', 'message': 'Access to this API is blocked due to static IP restrictions. Reason: The configured static IP (144.225.33.38, 80.225.198.238) does not match the request origin IP (172.134.221.65).', 'propertyPath': None, 'invalidValue': None, 'error_code': 'UDAPI1154', 'property_path': None, 'invalid_value': None}]}
+2026-12-28 22:55:03,967 [ERROR] ❌ Order Rejected by Upstox: Access to this API is blocked due to static IP restrictions. Reason: The configured static IP (144.225.33.38, 80.225.198.238) does not match the request origin IP (172.134.221.65).
+2026-12-28 22:55:03,968 [ERROR] ❌ [5m] Entry failed for COPPER FUT 31 DEC 26.
+2026-12-28 22:55:07,253 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.85 | 22:55:06 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:55:37,391 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.75 | 22:55:37 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:56:10,638 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.75 | 22:56:10 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:56:43,548 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.30 | 22:56:43 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:57:00,941 [INFO] [3m] Closed bar [22:54]: O: 1142.65 H: 1142.85 L: 1142.30 C: 1142.30
+2026-12-28 22:57:00,944 [INFO] 🚀 [3m] SIGNAL: SELL via RESISTANCE REJECTION (RED LINE) | COPPER FUT 31 DEC 26 | qty 1
+2026-12-28 22:57:01,599 [INFO] Upstox Order API Response [403]: {'status': 'error', 'errors': [{'errorCode': 'UDAPI1154', 'message': 'Access to this API is blocked due to static IP restrictions. Reason: The configured static IP (144.225.33.38, 80.225.198.238) does not match the request origin IP (172.134.221.65).', 'propertyPath': None, 'invalidValue': None, 'error_code': 'UDAPI1154', 'property_path': None, 'invalid_value': None}]}
+2026-12-28 22:57:01,599 [ERROR] ❌ Order Rejected by Upstox: Access to this API is blocked due to static IP restrictions. Reason: The configured static IP (144.225.33.38, 80.225.198.238) does not match the request origin IP (172.134.221.65).
+2026-12-28 22:57:01,600 [ERROR] ❌ [3m] Entry failed for COPPER FUT 31 DEC 26.
+2026-12-28 22:57:11,454 [WARNING] ⚠️ Quote frozen at ₹1142.30 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 22:57:14,753 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.30 (STALE) | 22:57:14 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:57:21,297 [INFO] ✅ Quote moving again.
+2026-12-28 22:57:47,543 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.55 | 22:57:47 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:58:10,970 [WARNING] ⚠️ Quote frozen at ₹1142.55 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 22:58:20,807 [INFO] ✅ Quote moving again.
+2026-12-28 22:58:20,807 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.50 | 22:58:20 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:58:53,636 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.50 | 22:58:53 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:59:10,011 [WARNING] ⚠️ Quote frozen at ₹1142.50 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 22:59:13,289 [INFO] ✅ Quote moving again.
+2026-12-28 22:59:26,416 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.40 | 22:59:26 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 22:59:59,147 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.40 | 22:59:58 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 23:00:02,436 [WARNING] ⚠️ Quote frozen at ₹1142.40 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 23:00:02,841 [INFO] [3m] Closed bar [22:57]: O: 1142.55 H: 1142.55 L: 1142.40 C: 1142.40
+2026-12-28 23:00:02,844 [INFO] 🟦 [3m] NEW UPPER RESISTANCE from 22:15 @ ₹1144.90 | Current: ₹1144.47
+2026-12-28 23:00:02,844 [WARNING] [3m] SELL via RESISTANCE REJECTION (RED LINE) ignored: quote is frozen.
+2026-12-28 23:00:02,844 [INFO] [5m] Closed bar [22:55]: O: 1142.85 H: 1142.85 L: 1142.30 C: 1142.40
+2026-12-28 23:00:02,846 [WARNING] [5m] SELL via RESISTANCE REJECTION (RED LINE) ignored: quote is frozen.
+2026-12-28 23:00:02,846 [INFO] [15m] Closed bar [22:45]: O: 1143.00 H: 1143.00 L: 1142.00 C: 1142.40
+2026-12-28 23:00:22,984 [INFO] ✅ Quote moving again.
+2026-12-28 23:00:29,555 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.30 | 23:00:29 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 23:00:59,671 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.70 | 23:00:59 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 23:01:29,716 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.50 | 23:01:29 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 23:01:59,729 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.55 | 23:01:59 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 23:02:32,930 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1141.95 | 23:02:32 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 23:03:03,109 [INFO] [3m] Closed bar [23:00]: O: 1142.50 H: 1143.00 L: 1141.95 C: 1142.15
+2026-12-28 23:03:03,112 [INFO] [3m] SELL via RESISTANCE REJECTION (RED LINE) ignored: outside entry window (23:03:02.328728)
+2026-12-28 23:03:06,405 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.15 | 23:03:06 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 23:03:39,340 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.30 | 23:03:39 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 23:04:12,246 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.30 | 23:04:11 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 23:04:42,910 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.35 | 23:04:42 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 23:05:03,054 [INFO] [5m] Closed bar [23:00]: O: 1142.50 H: 1143.00 L: 1141.95 C: 1142.35
+2026-12-28 23:05:03,056 [INFO] [5m] SELL via RESISTANCE REJECTION (RED LINE) ignored: outside entry window (23:05:02.401600)
+2026-12-28 23:05:12,917 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.35 | 23:05:12 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 23:05:16,247 [WARNING] ⚠️ Quote frozen at ₹1142.35 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 23:05:36,011 [INFO] ✅ Quote moving again.
+2026-12-28 23:05:45,884 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.20 | 23:05:45 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 23:06:03,299 [INFO] [3m] Closed bar [23:03]: O: 1142.60 H: 1142.90 L: 1142.20 C: 1142.20
+2026-12-28 23:06:03,301 [INFO] [3m] SELL via RESISTANCE REJECTION (RED LINE) ignored: outside entry window (23:06:02.147602)
+2026-12-28 23:06:16,951 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.20 | 23:06:16 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 23:06:49,849 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.75 | 23:06:49 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 23:07:22,749 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.50 | 23:07:22 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 23:07:39,198 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 1)
+2026-12-28 23:07:59,820 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 10)
+2026-12-28 23:08:22,728 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 20)
+2026-12-28 23:08:45,629 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 30)
+2026-12-28 23:09:08,485 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 40)
+2026-12-28 23:09:31,848 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 50)
+2026-12-28 23:09:54,703 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 60)
+2026-12-28 23:10:18,093 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 70)
+2026-12-28 23:10:40,929 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 80)
+2026-12-28 23:11:03,878 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 90)
+2026-12-28 23:11:26,806 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 100)
+2026-12-28 23:11:49,706 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 110)
+2026-12-28 23:12:12,601 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 120)
+2026-12-28 23:12:35,441 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 130)
+2026-12-28 23:12:58,322 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 140)
+2026-12-28 23:13:21,144 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 150)
+2026-12-28 23:13:43,992 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 160)
+2026-12-28 23:14:06,869 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 170)
+2026-12-28 23:14:29,726 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 180)
+2026-12-28 23:14:50,335 [INFO] ✅ Connection restored after 188 failed spot polls.
+2026-12-28 23:14:50,336 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.15 | 23:14:50 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 23:14:50,715 [INFO] [3m] Closed bar [23:06]: O: 1142.20 H: 1142.75 L: 1142.20 C: 1142.50 (polled)
+2026-12-28 23:14:50,715 [ERROR] [3m] Closed-bar mismatch; skipping signal evaluation for this bar.
+2026-12-28 23:14:50,715 [INFO] [5m] Closed bar [23:05]: O: 1142.20 H: 1142.75 L: 1142.20 C: 1142.20
+2026-12-28 23:15:21,920 [INFO] [3m] Closed bar [23:12]: O: 1142.00 H: 1144.00 L: 1141.70 C: 1143.15
+2026-12-28 23:15:21,923 [INFO] [5m] Closed bar [23:10]: O: 1142.20 H: 1144.00 L: 1141.70 C: 1143.15
+2026-12-28 23:15:21,924 [INFO] [15m] Closed bar [23:00]: O: 1142.50 H: 1144.00 L: 1141.70 C: 1143.15
+2026-12-28 23:15:25,215 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.15 | 23:15:24 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 23:15:58,095 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.75 | 23:15:57 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 23:16:28,242 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.75 | 23:16:27 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 23:16:31,522 [WARNING] ⚠️ Quote frozen at ₹1142.75 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 23:16:58,267 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.75 (STALE) | 23:16:57 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 23:17:31,169 [INFO] ✅ Quote moving again.
+2026-12-28 23:17:31,169 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.90 | 23:17:30 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 23:18:01,234 [INFO] [3m] Closed bar [23:15]: O: 1142.85 H: 1142.90 L: 1142.75 C: 1142.90
+2026-12-28 23:18:04,529 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.90 | 23:18:04 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 23:18:20,897 [WARNING] ⚠️ Quote frozen at ₹1142.90 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 23:18:37,302 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.90 (STALE) | 23:18:37 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 23:19:10,200 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.90 (STALE) | 23:19:09 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 23:19:16,795 [INFO] ✅ Quote moving again.
+2026-12-28 23:19:43,099 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.85 | 23:19:42 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 23:20:03,472 [INFO] [5m] Closed bar [23:15]: O: 1142.85 H: 1143.75 L: 1142.75 C: 1142.85
+2026-12-28 23:20:13,309 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.30 | 23:20:13 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 23:20:46,235 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.30 | 23:20:45 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 23:20:52,779 [WARNING] ⚠️ Quote frozen at ₹1143.30 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 23:21:03,079 [INFO] [3m] Closed bar [23:18]: O: 1142.90 H: 1143.75 L: 1142.85 C: 1143.30
+2026-12-28 23:21:19,466 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.30 (STALE) | 23:21:19 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 23:21:52,308 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.30 (STALE) | 23:21:52 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 23:22:22,308 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.30 (STALE) | 23:22:22 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 23:22:52,365 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.30 (STALE) | 23:22:52 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 23:23:25,161 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.30 (STALE) | 23:23:24 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 23:23:58,023 [INFO] ✅ Quote moving again.
+2026-12-28 23:23:58,023 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.70 | 23:23:57 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 23:24:01,702 [INFO] [3m] Closed bar [23:21]: O: 1143.30 H: 1143.30 L: 1142.70 C: 1142.70
+2026-12-28 23:24:01,705 [INFO] [3m] SELL via RESISTANCE REJECTION (RED LINE) ignored: outside entry window (23:24:01.023292)
+2026-12-28 23:24:31,219 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.70 | 23:24:30 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 23:24:47,632 [WARNING] ⚠️ Quote frozen at ₹1142.70 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 23:25:01,172 [INFO] [5m] Closed bar [23:20]: O: 1143.30 H: 1143.30 L: 1142.70 C: 1142.70
+2026-12-28 23:25:01,173 [WARNING] [5m] SELL via RESISTANCE REJECTION (RED LINE) ignored: quote is frozen.
+2026-12-28 23:25:04,455 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.70 (STALE) | 23:25:04 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 23:25:37,741 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.70 (STALE) | 23:25:37 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 23:26:07,805 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.70 (STALE) | 23:26:07 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 23:26:40,736 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.70 (STALE) | 23:26:40 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 23:26:44,007 [INFO] ✅ Quote moving again.
+2026-12-28 23:27:00,810 [INFO] [3m] Closed bar [23:24]: O: 1142.70 H: 1142.70 L: 1142.65 C: 1142.65
+2026-12-28 23:27:00,812 [INFO] [3m] SELL via RESISTANCE REJECTION (RED LINE) ignored: outside entry window (23:27:00.165663)
+2026-12-28 23:27:13,985 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1142.65 | 23:27:13 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 23:27:34,191 [WARNING] ⚠️ Quote frozen at ₹1142.65 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 23:27:40,784 [INFO] ✅ Quote moving again.
+2026-12-28 23:27:44,068 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.10 | 23:27:43 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 23:28:17,134 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.10 | 23:28:16 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 23:28:50,116 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.10 | 23:28:49 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 23:29:20,224 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.00 | 23:29:19 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 23:29:46,534 [WARNING] ⚠️ Quote frozen at ₹1143.00 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-28 23:29:53,086 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.00 (STALE) | 23:29:52 | 3m: flat | 5m: flat | 15m: flat
+2026-12-28 23:29:59,660 [INFO] ✅ Quote moving again.

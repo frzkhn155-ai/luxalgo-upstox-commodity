@@ -907,3 +907,383 @@
 2026-12-28 23:29:46,534 [WARNING] ⚠️ Quote frozen at ₹1143.00 for 15 polls: ignoring for bar building and blocking new entries.
 2026-12-28 23:29:53,086 [INFO] 💓 [HEARTBEAT] COPPER FUT 31 DEC 26: ₹1143.00 (STALE) | 23:29:52 | 3m: flat | 5m: flat | 15m: flat
 2026-12-28 23:29:59,660 [INFO] ✅ Quote moving again.
+2026-12-29 21:26:02,850 [INFO] Resolved contract: CRUDEOIL FUT 19 JAN 27 | key MCX_FO|580377 | expiry 2027-01-19 | lot 100 | tick 100.0
+2026-12-29 21:26:04,379 [INFO] Loaded 5220 1-minute bars for pre-warming (historical 4475, intraday 745, today 745). Last bar: 2026-12-29 21:24
+2026-12-29 21:26:04,404 [INFO] === COMMODITY MULTI-TIMEFRAME BOT STARTED [LIVE] ===
+2026-12-29 21:26:04,404 [INFO] Commodity: CRUDEOIL | Contract: CRUDEOIL FUT 19 JAN 27 | Lots per TF: 1 (contract lot size 100)
+2026-12-29 21:26:04,404 [INFO] Strategies: BREAKOUTS + SUPPORT/RESISTANCE BOUNCES (LONG & SHORT)
+2026-12-29 21:26:04,404 [INFO] [3m] SL 0.6% | BE +0.3% | Trail +0.4% (giveback 20.0%) | Lookback 14
+2026-12-29 21:26:04,404 [INFO] [5m] SL 0.8% | BE +0.4% | Trail +0.6% (giveback 22.0%) | Lookback 14
+2026-12-29 21:26:04,404 [INFO] [15m] SL 1.0% | BE +0.5% | Trail +0.7% (giveback 25.0%) | Lookback 14
+2026-12-29 21:26:04,405 [INFO] Each timeframe holds its own position independently.
+2026-12-29 21:26:05,320 [INFO] [5m] Closed bar [21:20]: O: 7512.00 H: 7519.00 L: 7510.00 C: 7514.00
+2026-12-29 21:26:34,917 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7509.00 | 21:26:34 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 21:27:01,304 [INFO] [3m] Closed bar [21:24]: O: 7516.00 H: 7517.00 L: 7503.00 C: 7505.00
+2026-12-29 21:27:01,307 [INFO] 🚀 [3m] SIGNAL: SELL via SUPPORT BREAKDOWN ('B') | CRUDEOIL FUT 19 JAN 27 | qty 1
+2026-12-29 21:27:02,629 [INFO] Upstox Order API Response [403]: {'status': 'error', 'errors': [{'errorCode': 'UDAPI1154', 'message': 'Access to this API is blocked due to static IP restrictions. Reason: The configured static IP (144.225.33.38, 80.225.198.238) does not match the request origin IP (20.64.17.135).', 'propertyPath': None, 'invalidValue': None, 'error_code': 'UDAPI1154', 'property_path': None, 'invalid_value': None}]}
+2026-12-29 21:27:02,629 [ERROR] ❌ Order Rejected by Upstox: Access to this API is blocked due to static IP restrictions. Reason: The configured static IP (144.225.33.38, 80.225.198.238) does not match the request origin IP (20.64.17.135).
+2026-12-29 21:27:02,630 [ERROR] ❌ [3m] Entry failed for CRUDEOIL FUT 19 JAN 27.
+2026-12-29 21:27:05,909 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7505.00 | 21:27:05 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 21:27:38,848 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7496.00 | 21:27:38 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 21:28:11,778 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7500.00 | 21:28:11 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 21:28:41,986 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7501.00 | 21:28:41 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 21:29:12,173 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7502.00 | 21:29:11 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 21:29:45,033 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7501.00 | 21:29:44 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 21:30:09,878 [INFO] [3m] Closed bar [21:27]: O: 7501.00 H: 7503.00 L: 7488.00 C: 7488.00
+2026-12-29 21:30:09,882 [INFO] [5m] Closed bar [21:25]: O: 7511.00 H: 7511.00 L: 7488.00 C: 7488.00
+2026-12-29 21:30:09,884 [INFO] [15m] Closed bar [21:15]: O: 7524.00 H: 7527.00 L: 7488.00 C: 7488.00
+2026-12-29 21:30:17,034 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7489.00 | 21:30:16 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 21:30:49,980 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7487.00 | 21:30:49 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 21:31:23,069 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7495.00 | 21:31:22 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 21:31:53,302 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7485.00 | 21:31:52 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 21:32:23,488 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7487.00 | 21:32:23 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 21:32:53,784 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7487.00 | 21:32:53 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 21:33:20,620 [INFO] [3m] Closed bar [21:30]: O: 7490.00 H: 7495.00 L: 7482.00 C: 7487.00
+2026-12-29 21:33:23,924 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7482.00 | 21:33:23 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 21:33:54,735 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7483.00 | 21:33:54 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 21:34:24,902 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7487.00 | 21:34:24 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 21:34:57,846 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7488.00 | 21:34:57 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 21:35:21,567 [WARNING] [5m] Official candle for [21:30] not published yet; using polled bar for it.
+2026-12-29 21:35:21,575 [INFO] [5m] Closed bar [21:30]: O: 7490.00 H: 7495.00 L: 7481.00 C: 7488.00 (polled)
+2026-12-29 21:35:28,200 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7490.00 | 21:35:27 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 21:36:01,137 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7485.00 | 21:36:00 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 21:36:21,645 [WARNING] [3m] Official candle for [21:33] not published yet; using polled bar for it.
+2026-12-29 21:36:21,659 [INFO] [3m] Closed bar [21:33]: O: 7487.00 H: 7491.00 L: 7481.00 C: 7485.00 (polled)
+2026-12-29 21:36:31,505 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7479.00 | 21:36:31 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 21:37:04,352 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7470.00 | 21:37:04 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 21:37:37,223 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7472.00 | 21:37:36 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 21:38:07,426 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7472.00 | 21:38:07 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 21:38:37,659 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7473.00 | 21:38:37 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 21:39:05,994 [INFO] [3m] Closed bar [21:36]: O: 7483.00 H: 7487.00 L: 7465.00 C: 7474.00
+2026-12-29 21:39:09,330 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7474.00 | 21:39:08 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 21:39:42,295 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7480.00 | 21:39:42 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 21:40:08,884 [INFO] [5m] Closed bar [21:35]: O: 7490.00 H: 7491.00 L: 7465.00 C: 7479.00
+2026-12-29 21:40:12,723 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7477.00 | 21:40:11 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 21:40:45,693 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7476.00 | 21:40:45 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 21:41:18,627 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7478.00 | 21:41:18 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 21:41:48,739 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7480.00 | 21:41:48 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 21:42:11,986 [INFO] [3m] Closed bar [21:39]: O: 7475.00 H: 7481.00 L: 7472.00 C: 7479.00
+2026-12-29 21:42:21,851 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7483.00 | 21:42:21 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 21:42:53,161 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7484.00 | 21:42:52 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 21:43:26,051 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7483.00 | 21:43:25 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 21:43:56,220 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7485.00 | 21:43:55 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 21:44:29,231 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7483.00 | 21:44:28 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 21:44:59,459 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7479.00 | 21:44:59 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 21:45:23,751 [INFO] [3m] Closed bar [21:42]: O: 7476.00 H: 7487.00 L: 7474.00 C: 7479.00
+2026-12-29 21:45:23,754 [INFO] [5m] Closed bar [21:40]: O: 7477.00 H: 7487.00 L: 7472.00 C: 7479.00
+2026-12-29 21:45:23,756 [INFO] [15m] Closed bar [21:30]: O: 7490.00 H: 7495.00 L: 7465.00 C: 7479.00
+2026-12-29 21:45:30,314 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7486.00 | 21:45:30 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 21:46:03,171 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7494.00 | 21:46:02 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 21:46:36,138 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7487.00 | 21:46:35 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 21:47:06,342 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7490.00 | 21:47:06 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 21:47:29,352 [WARNING] ⚠️ Quote frozen at ₹7490.00 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-29 21:47:36,438 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7490.00 (STALE) | 21:47:35 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 21:47:50,197 [INFO] ✅ Quote moving again.
+2026-12-29 21:48:03,789 [INFO] [3m] Closed bar [21:45]: O: 7478.00 H: 7495.00 L: 7478.00 C: 7487.00
+2026-12-29 21:48:07,082 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7483.00 | 21:48:06 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 21:48:39,933 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7483.00 | 21:48:39 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 21:48:49,819 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 1)
+2026-12-29 21:49:10,363 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 10)
+2026-12-29 21:49:33,825 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 20)
+2026-12-29 21:49:57,315 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 30)
+2026-12-29 21:50:20,262 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 40)
+2026-12-29 21:50:44,318 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 50)
+2026-12-29 21:51:07,300 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 60)
+2026-12-29 21:51:30,250 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 70)
+2026-12-29 21:51:54,266 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 80)
+2026-12-29 21:52:17,300 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 90)
+2026-12-29 21:52:40,237 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 100)
+2026-12-29 21:53:03,275 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 110)
+2026-12-29 21:53:27,803 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 120)
+2026-12-29 21:53:51,253 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 130)
+2026-12-29 21:54:14,758 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 140)
+2026-12-29 21:54:38,261 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 150)
+2026-12-29 21:55:02,404 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 160)
+2026-12-29 21:55:25,451 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 170)
+2026-12-29 21:55:48,945 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 180)
+2026-12-29 21:56:05,536 [INFO] ✅ Connection restored after 186 failed spot polls.
+2026-12-29 21:56:05,537 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7453.00 | 21:56:05 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 21:56:05,684 [INFO] [3m] Closed bar [21:48]: O: 7485.00 H: 7485.00 L: 7480.00 C: 7480.00 (polled)
+2026-12-29 21:56:05,685 [ERROR] [3m] Closed-bar mismatch; skipping signal evaluation for this bar.
+2026-12-29 21:56:05,685 [INFO] [5m] Closed bar [21:45]: O: 7479.00 H: 7495.00 L: 7479.00 C: 7480.00 (polled)
+2026-12-29 21:56:05,685 [ERROR] [5m] Closed-bar mismatch; skipping signal evaluation for this bar.
+2026-12-29 21:56:36,030 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7446.00 | 21:56:35 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 21:57:23,832 [WARNING] [3m] Official candle for [21:54] not published yet; using polled bar for it.
+2026-12-29 21:57:23,840 [INFO] [3m] Closed bar [21:54]: O: 7453.00 H: 7453.00 L: 7444.00 C: 7444.00 (polled)
+2026-12-29 21:57:27,123 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7450.00 | 21:57:26 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 21:57:57,349 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7455.00 | 21:57:57 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 21:58:30,281 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7460.00 | 21:58:29 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 21:59:01,072 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7462.00 | 21:59:00 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 21:59:34,481 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7463.00 | 21:59:33 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:00:05,241 [INFO] [3m] Closed bar [21:57]: O: 7443.00 H: 7464.00 L: 7443.00 C: 7453.00
+2026-12-29 22:00:05,244 [INFO] [5m] Closed bar [21:55]: O: 7460.00 H: 7464.00 L: 7443.00 C: 7453.00
+2026-12-29 22:00:05,246 [INFO] [15m] Closed bar [21:45]: O: 7478.00 H: 7495.00 L: 7443.00 C: 7453.00
+2026-12-29 22:00:08,531 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7457.00 | 22:00:08 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:00:41,452 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7459.00 | 22:00:41 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:01:11,685 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7460.00 | 22:01:11 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:01:44,620 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7451.00 | 22:01:44 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:02:15,369 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7451.00 | 22:02:14 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:02:48,524 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7454.00 | 22:02:48 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:03:13,869 [INFO] [3m] Closed bar [22:00]: O: 7454.00 H: 7461.00 L: 7450.00 C: 7453.00
+2026-12-29 22:03:20,443 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7450.00 | 22:03:20 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:03:53,326 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7457.00 | 22:03:53 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:04:26,868 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7456.00 | 22:04:26 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:04:59,760 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7455.00 | 22:04:59 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:05:16,347 [INFO] [5m] Closed bar [22:00]: O: 7454.00 H: 7461.00 L: 7450.00 C: 7451.00
+2026-12-29 22:05:30,082 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7454.00 | 22:05:29 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:06:03,590 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7465.00 | 22:06:02 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:06:17,940 [INFO] [3m] Closed bar [22:03]: O: 7452.00 H: 7463.00 L: 7450.00 C: 7463.00
+2026-12-29 22:06:34,485 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7465.00 | 22:06:34 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:07:04,628 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7469.00 | 22:07:04 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:07:37,540 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7463.00 | 22:07:37 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:08:08,353 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7464.00 | 22:08:08 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:08:41,165 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7463.00 | 22:08:40 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:09:21,219 [WARNING] [3m] Official candle for [22:06] not published yet; using polled bar for it.
+2026-12-29 22:09:21,229 [INFO] [3m] Closed bar [22:06]: O: 7465.00 H: 7470.00 L: 7463.00 C: 7463.00 (polled)
+2026-12-29 22:09:24,526 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7463.00 | 22:09:24 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:09:57,349 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7463.00 | 22:09:57 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:10:21,165 [WARNING] [5m] Official candle for [22:05] not published yet; using polled bar for it.
+2026-12-29 22:10:21,173 [INFO] [5m] Closed bar [22:05]: O: 7451.00 H: 7470.00 L: 7451.00 C: 7463.00 (polled)
+2026-12-29 22:10:27,743 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7465.00 | 22:10:27 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:10:57,840 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7469.00 | 22:10:57 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:11:31,024 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7465.00 | 22:11:30 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:12:01,162 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7464.00 | 22:12:00 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:12:01,531 [INFO] [3m] Closed bar [22:09]: O: 7467.00 H: 7470.00 L: 7462.00 C: 7464.00
+2026-12-29 22:12:31,165 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7465.00 | 22:12:30 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:13:01,403 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7466.00 | 22:13:01 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:13:34,380 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7467.00 | 22:13:34 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:14:07,842 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7469.00 | 22:14:06 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:14:40,693 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7469.00 | 22:14:40 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:15:11,491 [INFO] [3m] Closed bar [22:12]: O: 7465.00 H: 7476.00 L: 7464.00 C: 7475.00
+2026-12-29 22:15:11,494 [INFO] [5m] Closed bar [22:10]: O: 7466.00 H: 7476.00 L: 7462.00 C: 7475.00
+2026-12-29 22:15:11,496 [INFO] [15m] Closed bar [22:00]: O: 7454.00 H: 7476.00 L: 7450.00 C: 7475.00
+2026-12-29 22:15:14,768 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7475.00 | 22:15:14 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:15:47,750 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7475.00 | 22:15:47 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:16:20,743 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7470.00 | 22:16:20 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:16:50,893 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7470.00 | 22:16:50 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:17:17,215 [WARNING] ⚠️ Quote frozen at ₹7470.00 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-29 22:17:23,839 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7470.00 (STALE) | 22:17:23 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:17:50,129 [INFO] ✅ Quote moving again.
+2026-12-29 22:17:56,696 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7474.00 | 22:17:56 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:18:16,576 [INFO] [3m] Closed bar [22:15]: O: 7474.00 H: 7474.00 L: 7468.00 C: 7474.00
+2026-12-29 22:18:29,732 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7474.00 | 22:18:29 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:18:59,349 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 1)
+2026-12-29 22:19:20,506 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 10)
+2026-12-29 22:19:43,433 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 20)
+2026-12-29 22:20:06,908 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 30)
+2026-12-29 22:20:29,813 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 40)
+2026-12-29 22:20:52,646 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 50)
+2026-12-29 22:21:15,544 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 60)
+2026-12-29 22:21:38,398 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 70)
+2026-12-29 22:22:01,856 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 80)
+2026-12-29 22:22:24,670 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 90)
+2026-12-29 22:22:47,522 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 100)
+2026-12-29 22:23:10,959 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 110)
+2026-12-29 22:23:35,603 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 120)
+2026-12-29 22:23:58,506 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 130)
+2026-12-29 22:24:22,496 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 140)
+2026-12-29 22:24:45,345 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 150)
+2026-12-29 22:25:08,781 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 160)
+2026-12-29 22:25:32,883 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 170)
+2026-12-29 22:25:55,882 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 180)
+2026-12-29 22:26:07,364 [INFO] ✅ Connection restored after 184 failed spot polls.
+2026-12-29 22:26:07,365 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7476.00 | 22:26:07 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:26:07,490 [INFO] [3m] Closed bar [22:18]: O: 7470.00 H: 7475.00 L: 7470.00 C: 7472.00 (polled)
+2026-12-29 22:26:07,490 [ERROR] [3m] Closed-bar mismatch; skipping signal evaluation for this bar.
+2026-12-29 22:26:07,490 [INFO] [5m] Closed bar [22:15]: O: 7475.00 H: 7475.00 L: 7469.00 C: 7472.00 (polled)
+2026-12-29 22:26:07,490 [ERROR] [5m] Closed-bar mismatch; skipping signal evaluation for this bar.
+2026-12-29 22:26:38,323 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7476.00 | 22:26:38 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:27:06,648 [INFO] [3m] Closed bar [22:24]: O: 7475.00 H: 7479.00 L: 7474.00 C: 7479.00
+2026-12-29 22:27:09,934 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7480.00 | 22:27:09 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:27:40,081 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7475.00 | 22:27:39 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:28:12,971 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7474.00 | 22:28:12 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:28:45,924 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7476.00 | 22:28:45 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:29:10,034 [WARNING] ⚠️ Quote frozen at ₹7476.00 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-29 22:29:16,602 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7476.00 (STALE) | 22:29:16 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:29:49,455 [INFO] ✅ Quote moving again.
+2026-12-29 22:29:49,455 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7470.00 | 22:29:49 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:30:17,349 [INFO] [3m] Closed bar [22:27]: O: 7480.00 H: 7480.00 L: 7469.00 C: 7469.00
+2026-12-29 22:30:17,352 [INFO] [5m] Closed bar [22:25]: O: 7474.00 H: 7480.00 L: 7469.00 C: 7469.00
+2026-12-29 22:30:17,354 [INFO] [15m] Closed bar [22:15]: O: 7474.00 H: 7480.00 L: 7465.00 C: 7469.00
+2026-12-29 22:30:20,639 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7469.00 | 22:30:20 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:30:53,446 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7462.00 | 22:30:53 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:31:26,450 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7460.00 | 22:31:26 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:31:59,379 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7455.00 | 22:31:59 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:32:29,723 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7454.00 | 22:32:29 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:33:00,643 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7455.00 | 22:33:00 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:33:21,162 [WARNING] [3m] Official candle for [22:30] not published yet; using polled bar for it.
+2026-12-29 22:33:21,171 [INFO] [3m] Closed bar [22:30]: O: 7472.00 H: 7472.00 L: 7453.00 C: 7455.00 (polled)
+2026-12-29 22:33:31,002 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7451.00 | 22:33:30 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:34:01,212 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7452.00 | 22:34:00 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:34:31,405 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7454.00 | 22:34:31 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:35:01,608 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7450.00 | 22:35:01 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:35:22,125 [WARNING] [5m] Official candle for [22:30] not published yet; using polled bar for it.
+2026-12-29 22:35:22,133 [INFO] [5m] Closed bar [22:30]: O: 7472.00 H: 7472.00 L: 7445.00 C: 7445.00 (polled)
+2026-12-29 22:35:32,035 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7454.00 | 22:35:31 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:36:22,101 [WARNING] [3m] Official candle for [22:33] not published yet; using polled bar for it.
+2026-12-29 22:36:22,109 [INFO] [3m] Closed bar [22:33]: O: 7455.00 H: 7455.00 L: 7445.00 C: 7454.00 (polled)
+2026-12-29 22:36:26,039 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7454.00 | 22:36:25 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:36:58,940 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7451.00 | 22:36:58 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:37:30,226 [WARNING] ⚠️ Quote frozen at ₹7451.00 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-29 22:37:30,226 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7451.00 (STALE) | 22:37:29 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:37:43,378 [INFO] ✅ Quote moving again.
+2026-12-29 22:38:03,255 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7453.00 | 22:38:02 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:38:36,206 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7456.00 | 22:38:35 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:39:07,763 [INFO] [3m] Closed bar [22:36]: O: 7453.00 H: 7458.00 L: 7451.00 C: 7456.00
+2026-12-29 22:39:11,047 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7453.00 | 22:39:10 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:39:43,968 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7454.00 | 22:39:43 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:40:10,335 [INFO] [5m] Closed bar [22:35]: O: 7453.00 H: 7458.00 L: 7451.00 C: 7453.00
+2026-12-29 22:40:16,916 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7454.00 | 22:40:16 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:40:49,772 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7450.00 | 22:40:49 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:41:19,975 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7450.00 | 22:41:19 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:41:40,924 [WARNING] ⚠️ Quote frozen at ₹7450.00 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-29 22:41:50,791 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7450.00 (STALE) | 22:41:50 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:41:54,080 [INFO] ✅ Quote moving again.
+2026-12-29 22:42:13,963 [INFO] [3m] Closed bar [22:39]: O: 7454.00 H: 7454.00 L: 7446.00 C: 7450.00
+2026-12-29 22:42:13,966 [INFO] 🟥 [3m] NEW LOWER SUPPORT from 21:57 @ ₹7443.00 | Current: ₹7454.91
+2026-12-29 22:42:21,086 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7451.00 | 22:42:20 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:42:53,951 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7456.00 | 22:42:53 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:43:24,058 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7453.00 | 22:43:23 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:43:56,995 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7455.00 | 22:43:56 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:44:29,900 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7443.00 | 22:44:29 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:45:00,742 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7442.00 | 22:45:00 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:45:20,421 [INFO] [3m] Closed bar [22:42]: O: 7451.00 H: 7457.00 L: 7440.00 C: 7442.00
+2026-12-29 22:45:20,424 [INFO] 🚀 [3m] SIGNAL: SELL via SUPPORT BREAKDOWN ('B') | CRUDEOIL FUT 19 JAN 27 | qty 1
+2026-12-29 22:45:21,002 [INFO] Upstox Order API Response [403]: {'status': 'error', 'errors': [{'errorCode': 'UDAPI1154', 'message': 'Access to this API is blocked due to static IP restrictions. Reason: The configured static IP (144.225.33.38, 80.225.198.238) does not match the request origin IP (20.64.17.135).', 'propertyPath': None, 'invalidValue': None, 'error_code': 'UDAPI1154', 'property_path': None, 'invalid_value': None}]}
+2026-12-29 22:45:21,002 [ERROR] ❌ Order Rejected by Upstox: Access to this API is blocked due to static IP restrictions. Reason: The configured static IP (144.225.33.38, 80.225.198.238) does not match the request origin IP (20.64.17.135).
+2026-12-29 22:45:21,003 [ERROR] ❌ [3m] Entry failed for CRUDEOIL FUT 19 JAN 27.
+2026-12-29 22:45:21,003 [INFO] [5m] Closed bar [22:40]: O: 7452.00 H: 7457.00 L: 7440.00 C: 7442.00
+2026-12-29 22:45:21,005 [INFO] [15m] Closed bar [22:30]: O: 7472.00 H: 7472.00 L: 7440.00 C: 7442.00
+2026-12-29 22:45:30,888 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7441.00 | 22:45:30 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:46:03,819 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7442.00 | 22:46:03 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:46:34,072 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7437.00 | 22:46:33 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:47:06,944 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7430.00 | 22:47:06 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:47:37,185 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7425.00 | 22:47:36 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:48:23,934 [WARNING] [3m] Official candle for [22:45] not published yet; using polled bar for it.
+2026-12-29 22:48:23,943 [INFO] [3m] Closed bar [22:45]: O: 7442.00 H: 7443.00 L: 7423.00 C: 7423.00 (polled)
+2026-12-29 22:48:27,241 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7420.00 | 22:48:26 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:49:00,833 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7419.00 | 22:48:59 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:49:04,135 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 1)
+2026-12-29 22:49:24,678 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 10)
+2026-12-29 22:49:48,099 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 20)
+2026-12-29 22:50:10,962 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 30)
+2026-12-29 22:50:33,844 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 40)
+2026-12-29 22:50:57,314 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 50)
+2026-12-29 22:51:20,259 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 60)
+2026-12-29 22:51:43,781 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 70)
+2026-12-29 22:52:07,768 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 80)
+2026-12-29 22:52:32,319 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 90)
+2026-12-29 22:52:55,749 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 100)
+2026-12-29 22:53:19,289 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 110)
+2026-12-29 22:53:42,768 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 120)
+2026-12-29 22:54:05,611 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 130)
+2026-12-29 22:54:28,457 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 140)
+2026-12-29 22:54:51,351 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 150)
+2026-12-29 22:55:14,839 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 160)
+2026-12-29 22:55:38,256 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 170)
+2026-12-29 22:56:01,167 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 180)
+2026-12-29 22:56:05,743 [INFO] ✅ Connection restored after 181 failed spot polls.
+2026-12-29 22:56:05,744 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7439.00 | 22:56:05 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:56:05,883 [INFO] [3m] Closed bar [22:48]: O: 7422.00 H: 7422.00 L: 7419.00 C: 7419.00 (polled)
+2026-12-29 22:56:05,883 [ERROR] [3m] Closed-bar mismatch; skipping signal evaluation for this bar.
+2026-12-29 22:56:05,883 [INFO] [5m] Closed bar [22:45]: O: 7442.00 H: 7443.00 L: 7419.00 C: 7419.00 (polled)
+2026-12-29 22:56:05,883 [ERROR] [5m] Closed-bar mismatch; skipping signal evaluation for this bar.
+2026-12-29 22:56:38,876 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7437.00 | 22:56:38 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:57:21,527 [INFO] [3m] Closed bar [22:54]: O: 7429.00 H: 7442.00 L: 7429.00 C: 7437.00
+2026-12-29 22:57:24,807 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7434.00 | 22:57:24 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:57:57,702 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7430.00 | 22:57:57 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:58:27,946 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7436.00 | 22:58:27 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:59:00,845 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7432.00 | 22:59:00 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 22:59:30,983 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7440.00 | 22:59:30 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 23:00:21,146 [WARNING] [3m] Official candle for [22:57] not published yet; using polled bar for it.
+2026-12-29 23:00:21,155 [WARNING] [5m] Official candle for [22:55] not published yet; using polled bar for it.
+2026-12-29 23:00:21,162 [WARNING] [15m] Official candle for [22:45] not published yet; using polled bar for it.
+2026-12-29 23:00:21,169 [INFO] [3m] Closed bar [22:57]: O: 7437.00 H: 7440.00 L: 7430.00 C: 7439.00 (polled)
+2026-12-29 23:00:21,172 [INFO] [5m] Closed bar [22:55]: O: 7439.00 H: 7441.00 L: 7430.00 C: 7439.00 (polled)
+2026-12-29 23:00:21,173 [INFO] [15m] Closed bar [22:45]: O: 7442.00 H: 7443.00 L: 7419.00 C: 7439.00 (polled)
+2026-12-29 23:00:24,467 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7441.00 | 23:00:24 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 23:00:57,943 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7437.00 | 23:00:57 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 23:01:30,820 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7441.00 | 23:01:30 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 23:02:01,844 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7447.00 | 23:02:01 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 23:02:34,852 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7448.00 | 23:02:34 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 23:03:01,622 [INFO] [3m] Closed bar [23:00]: O: 7438.00 H: 7449.00 L: 7435.00 C: 7448.00
+2026-12-29 23:03:04,933 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7447.00 | 23:03:04 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 23:03:35,095 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7445.00 | 23:03:34 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 23:04:05,220 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7446.00 | 23:04:04 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 23:04:38,199 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7447.00 | 23:04:37 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 23:05:08,107 [INFO] [5m] Closed bar [23:00]: O: 7438.00 H: 7449.00 L: 7435.00 C: 7442.00
+2026-12-29 23:05:11,394 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7439.00 | 23:05:11 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 23:05:41,628 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7441.00 | 23:05:40 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 23:06:09,285 [INFO] [3m] Closed bar [23:03]: O: 7447.00 H: 7447.00 L: 7439.00 C: 7442.00
+2026-12-29 23:06:12,571 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7442.00 | 23:06:12 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 23:06:45,562 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7443.00 | 23:06:45 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 23:07:15,791 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7448.00 | 23:07:15 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 23:07:45,988 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7448.00 | 23:07:45 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 23:07:59,142 [WARNING] ⚠️ Quote frozen at ₹7448.00 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-29 23:08:18,868 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7448.00 (STALE) | 23:08:18 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 23:08:22,690 [INFO] ✅ Quote moving again.
+2026-12-29 23:08:50,784 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7450.00 | 23:08:49 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 23:09:14,871 [INFO] [3m] Closed bar [23:06]: O: 7445.00 H: 7450.00 L: 7443.00 C: 7450.00
+2026-12-29 23:09:21,448 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7450.00 | 23:09:21 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 23:09:28,014 [WARNING] ⚠️ Quote frozen at ₹7450.00 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-29 23:09:54,326 [INFO] ✅ Quote moving again.
+2026-12-29 23:09:54,327 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7449.00 | 23:09:54 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 23:10:16,320 [INFO] [5m] Closed bar [23:05]: O: 7439.00 H: 7450.00 L: 7439.00 C: 7449.00
+2026-12-29 23:10:26,241 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7450.00 | 23:10:25 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 23:10:59,083 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7447.00 | 23:10:58 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 23:11:29,362 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7445.00 | 23:11:29 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 23:11:59,544 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7445.00 | 23:11:59 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 23:12:21,031 [INFO] [3m] Closed bar [23:09]: O: 7449.00 H: 7450.00 L: 7444.00 C: 7445.00
+2026-12-29 23:12:31,456 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7439.00 | 23:12:31 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 23:13:01,646 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7438.00 | 23:13:01 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 23:13:34,539 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7435.00 | 23:13:34 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 23:14:07,612 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7435.00 | 23:14:07 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 23:14:40,475 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7437.00 | 23:14:40 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 23:15:21,733 [WARNING] [3m] Official candle for [23:12] not published yet; using polled bar for it.
+2026-12-29 23:15:21,742 [WARNING] [5m] Official candle for [23:10] not published yet; using polled bar for it.
+2026-12-29 23:15:21,750 [WARNING] [15m] Official candle for [23:00] not published yet; using polled bar for it.
+2026-12-29 23:15:21,756 [INFO] [3m] Closed bar [23:12]: O: 7445.00 H: 7445.00 L: 7433.00 C: 7437.00 (polled)
+2026-12-29 23:15:21,759 [INFO] [5m] Closed bar [23:10]: O: 7449.00 H: 7450.00 L: 7433.00 C: 7437.00 (polled)
+2026-12-29 23:15:21,761 [INFO] [15m] Closed bar [23:00]: O: 7439.00 H: 7450.00 L: 7433.00 C: 7437.00 (polled)
+2026-12-29 23:15:25,045 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7436.00 | 23:15:24 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 23:15:55,256 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7438.00 | 23:15:54 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 23:16:28,287 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7438.00 | 23:16:27 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 23:17:01,337 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7437.00 | 23:17:01 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 23:17:27,648 [WARNING] ⚠️ Quote frozen at ₹7437.00 for 15 polls: ignoring for bar building and blocking new entries.
+2026-12-29 23:17:30,928 [INFO] ✅ Quote moving again.
+2026-12-29 23:17:34,256 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7437.00 | 23:17:33 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 23:18:04,010 [INFO] [3m] Closed bar [23:15]: O: 7436.00 H: 7441.00 L: 7435.00 C: 7441.00
+2026-12-29 23:18:07,288 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7441.00 | 23:18:07 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 23:18:40,136 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7439.00 | 23:18:39 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 23:19:13,041 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 1)
+2026-12-29 23:19:34,885 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 10)
+2026-12-29 23:19:58,372 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 20)
+2026-12-29 23:20:21,803 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 30)
+2026-12-29 23:20:44,698 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 40)
+2026-12-29 23:21:07,627 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 50)
+2026-12-29 23:21:32,418 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 60)
+2026-12-29 23:21:55,390 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 70)
+2026-12-29 23:22:18,801 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 80)
+2026-12-29 23:22:42,240 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 90)
+2026-12-29 23:23:05,747 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 100)
+2026-12-29 23:23:30,977 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 110)
+2026-12-29 23:23:54,397 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 120)
+2026-12-29 23:24:17,204 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 130)
+2026-12-29 23:24:40,776 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 140)
+2026-12-29 23:25:03,632 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 150)
+2026-12-29 23:25:26,491 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 160)
+2026-12-29 23:25:50,037 [WARNING] LTP HTTP 429: {"status":"error","errors":[{"errorCode":"UDAPI10005","message":"Too Many Request Sent","propertyPath":null,"invalidValue":null,"error_code":"UDAPI10005","property_path":null,"invalid_value":null}]} (failed polls so far: 170)
+2026-12-29 23:26:06,068 [INFO] ✅ Connection restored after 176 failed spot polls.
+2026-12-29 23:26:06,069 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7434.00 | 23:26:05 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 23:26:06,239 [INFO] [3m] Closed bar [23:18]: O: 7441.00 H: 7441.00 L: 7438.00 C: 7438.00 (polled)
+2026-12-29 23:26:06,239 [ERROR] [3m] Closed-bar mismatch; skipping signal evaluation for this bar.
+2026-12-29 23:26:06,239 [INFO] [5m] Closed bar [23:15]: O: 7437.00 H: 7441.00 L: 7435.00 C: 7438.00 (polled)
+2026-12-29 23:26:06,239 [ERROR] [5m] Closed-bar mismatch; skipping signal evaluation for this bar.
+2026-12-29 23:26:39,082 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7435.00 | 23:26:38 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 23:27:23,128 [WARNING] [3m] Official candle for [23:24] not published yet; using polled bar for it.
+2026-12-29 23:27:23,137 [INFO] [3m] Closed bar [23:24]: O: 7434.00 H: 7438.00 L: 7434.00 C: 7438.00 (polled)
+2026-12-29 23:27:26,429 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7438.00 | 23:27:26 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 23:27:59,299 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7440.00 | 23:27:59 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 23:28:29,468 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7443.00 | 23:28:29 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 23:29:02,350 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7445.00 | 23:29:02 | 3m: flat | 5m: flat | 15m: flat
+2026-12-29 23:29:32,556 [INFO] 💓 [HEARTBEAT] CRUDEOIL FUT 19 JAN 27: ₹7445.00 | 23:29:32 | 3m: flat | 5m: flat | 15m: flat
